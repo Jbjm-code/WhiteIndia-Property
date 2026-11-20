@@ -1,0 +1,1371 @@
+/* =========================================================
+   WHITEINDIA PROPERTY
+   RESPONSIVE NAVBAR
+   Desktop + Laptop + Tablet + Mobile
+========================================================= */
+
+
+/* =========================================================
+   GLOBAL NAVBAR FONT
+========================================================= */
+
+.navbar,
+.navbar button,
+.navbar a,
+.navbar span,
+.sidebar,
+.sidebar button,
+.sidebar a,
+.sidebar span {
+  font-family: Georgia, "Times New Roman", serif !important;
+}
+
+
+/* =========================================================
+   MAIN NAVBAR
+========================================================= */
+
+.navbar {
+  position: fixed;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 80px;
+
+  z-index: 1000;
+
+  background: transparent;
+
+  box-sizing: border-box;
+
+  /* IMPORTANT */
+  transform: translateY(0);
+
+  transition:
+    transform 0.35s ease,
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+
+/* =========================================================
+   NAVBAR VISIBLE
+========================================================= */
+
+.navbarVisible {
+  transform: translateY(0);
+}
+
+
+/* =========================================================
+   NAVBAR HIDDEN
+========================================================= */
+
+.navbarHidden {
+  transform: translateY(-100%);
+}
+
+
+/* =========================================================
+   NAVBAR WHEN USER SCROLLS UP
+   WHITE BACKGROUND
+========================================================= */
+
+.navbarScrolled {
+  background: rgba(255, 255, 255, 0.98);
+
+  box-shadow:
+    0 3px 15px rgba(0, 0, 0, 0.08);
+
+  backdrop-filter: blur(8px);
+}
+
+
+/* =========================================================
+   NAVBAR INNER
+========================================================= */
+
+.navbarInner {
+  width: 100%;
+  height: 100%;
+
+  padding: 0 3.2vw;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   LOGO
+========================================================= */
+
+.logoWrapper {
+  display: flex;
+  align-items: center;
+
+  cursor: pointer;
+
+  flex-shrink: 0;
+}
+
+
+.logo {
+  width: 200px;
+  height: auto;
+
+  display: block;
+
+  object-fit: contain;
+}
+
+
+/* =========================================================
+   DESKTOP MENU
+========================================================= */
+
+.desktopMenu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 27px;
+
+  margin-left: auto;
+  margin-right: 0;
+
+  height: 100%;
+}
+
+
+.desktopMenuItem {
+  position: relative;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  padding: 8px 0;
+
+  font-family: Georgia, "Times New Roman", serif !important;
+
+  font-size: 20px;
+  font-weight: 400;
+  font-style: normal;
+
+  color: #111;
+
+  cursor: pointer;
+
+  white-space: nowrap;
+
+  transition: color 0.2s ease;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   ACTIVE UNDERLINE
+========================================================= */
+
+.desktopMenuItem::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  right: 0;
+
+  bottom: 0;
+
+  height: 2px;
+
+  background: #111;
+
+  transform: scaleX(0);
+
+  transform-origin: center;
+
+  transition: transform 0.2s ease;
+}
+
+
+.desktopMenuItem.active::after {
+  transform: scaleX(1);
+}
+
+
+/* HOVER */
+
+.desktopMenuItem:hover::after {
+  transform: scaleX(1);
+}
+
+
+/* =========================================================
+   HAMBURGER
+========================================================= */
+
+.hamburger {
+  display: none;
+
+  border: none;
+
+  background: transparent;
+
+  width: 44px;
+  height: 44px;
+
+  padding: 8px;
+
+  cursor: pointer;
+
+  box-sizing: border-box;
+}
+
+
+.hamburger span {
+  display: block;
+
+  width: 25px;
+  height: 2px;
+
+  background: #111;
+
+  margin: 5px auto;
+}
+
+
+/* =========================================================
+   SIDEBAR OVERLAY
+========================================================= */
+
+.sidebarOverlay {
+  position: fixed;
+
+  inset: 0;
+
+  background: transparent;
+
+  z-index: 1098;
+}
+
+
+/* =========================================================
+   MOBILE / TABLET SIDEBAR
+========================================================= */
+
+.sidebar {
+  position: fixed;
+
+  top: 0;
+  right: 0;
+  bottom: 0;
+
+  width: 73%;
+
+  max-width: 430px;
+  min-width: 250px;
+
+  height: 100vh;
+  height: 100dvh;
+
+  z-index: 1099;
+
+  background:
+    linear-gradient(
+      105deg,
+      #07527c 0%,
+      #086f9f 38%,
+      #078ac2 72%,
+      #20a5df 100%
+    );
+
+  display: flex;
+  flex-direction: column;
+
+  box-sizing: border-box;
+
+  overflow: hidden;
+
+  animation: sidebarOpen 0.25s ease-out;
+}
+
+
+/* =========================================================
+   SIDEBAR ANIMATION
+========================================================= */
+
+@keyframes sidebarOpen {
+
+  from {
+    transform: translateX(100%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+
+}
+
+
+/* =========================================================
+   CLOSE BUTTON
+========================================================= */
+
+.closeButton {
+  position: absolute;
+
+  top: 20px;
+  right: 17px;
+
+  width: 38px;
+  height: 38px;
+
+  border: none;
+
+  background: transparent;
+
+  cursor: pointer;
+
+  z-index: 2;
+
+  padding: 0;
+}
+
+
+.closeButton span {
+  position: absolute;
+
+  top: 18px;
+  left: 7px;
+
+  width: 25px;
+  height: 1.5px;
+
+  background: #ffffff;
+
+  border-radius: 2px;
+}
+
+
+.closeButton span:first-child {
+  transform: rotate(45deg);
+}
+
+
+.closeButton span:last-child {
+  transform: rotate(-45deg);
+}
+
+
+/* =========================================================
+   SIDEBAR MENU
+========================================================= */
+
+.sidebarMenu {
+  width: 100%;
+
+  margin-top: 67px;
+
+  padding: 0 19px;
+
+  box-sizing: border-box;
+
+  flex: 0 0 auto;
+}
+
+
+/* =========================================================
+   SIDEBAR MENU ITEM
+========================================================= */
+
+.sidebarMenuItem {
+  width: 100%;
+
+  min-height: 46px;
+
+  padding: 0;
+
+  border: none;
+
+  border-bottom:
+    1px solid rgba(255, 255, 255, 0.85);
+
+  background: transparent;
+
+  color: #ffffff;
+
+  display: flex;
+  align-items: center;
+
+  text-align: left;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif !important;
+
+  font-size: 15px;
+  font-weight: 600;
+  font-style: normal;
+
+  cursor: pointer;
+
+  box-sizing: border-box;
+}
+
+
+.sidebarMenuItem:first-child {
+  border-top: none;
+}
+
+
+/* =========================================================
+   SIDEBAR ACTIVE PAGE
+========================================================= */
+
+.sidebarActive {
+  color: #ffffff;
+
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   DESKTOP RIGHT SIDE ACTIONS
+========================================================= */
+
+.desktopActions {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  margin-left: 20px;
+
+  flex-shrink: 0;
+}
+
+
+/* =========================================================
+   DESKTOP CALL BUTTON
+========================================================= */
+
+.callButton {
+  display: flex;
+  align-items: center;
+
+  gap: 7px;
+
+  width: 220px;
+  height: 44px;
+
+  padding: 0 12px 0 6px;
+
+  border-radius: 30px;
+ background:
+    linear-gradient(
+      90deg,
+      #06486e 30%,
+      #2c99d8 80%,
+      #096faa 95%
+    );
+
+  color: #ffffff;
+
+  text-decoration: none;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif !important;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  white-space: nowrap;
+
+  box-sizing: border-box;
+
+  transition:
+    transform 0.2s ease;
+}
+
+
+.callButton:hover {
+  transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   PHONE CIRCLE
+========================================================= */
+
+.phoneCircle {
+  width: 34px;
+  height: 34px;
+
+  border-radius: 50%;
+
+  background: #b6d9e6;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+}
+
+
+/* =========================================================
+   PHONE ICON
+========================================================= */
+
+.phoneIcon {
+  width: 16px;
+  height: 16px;
+
+  fill: #096faa;
+}
+
+
+/* =========================================================
+   CALL TEXT
+========================================================= */
+
+.callText {
+  font-family:
+    Arial,
+    Helvetica,
+    sans-serif !important;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  white-space: nowrap;
+
+  letter-spacing: 0;
+}
+
+
+
+/* =========================================================
+   DESKTOP ARROW
+========================================================= */
+
+.arrowIcon {
+  width: 13px;
+  height: 13px;
+
+  fill: none;
+
+  stroke: currentColor;
+
+  stroke-width: 2;
+
+  stroke-linecap: round;
+
+  stroke-linejoin: round;
+}
+
+
+/* =========================================================
+   SIDEBAR BOTTOM ACTIONS
+========================================================= */
+
+.sidebarActions {
+  width: 100%;
+
+  margin-top: auto;
+
+  padding: 20px 19px 22px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 10px;
+
+  box-sizing: border-box;
+
+  flex-shrink: 0;
+}
+
+
+/* =========================================================
+   SIDEBAR CALL BUTTON
+========================================================= */
+
+.sidebarCallButton {
+  width: 100%;
+
+  height: 43px;
+
+  padding: 0 12px 0 7px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  border-radius: 25px;
+
+   background:
+    linear-gradient(
+      90deg,
+      #06486e 30%,
+      #2c99d8 80%,
+      #032e47 95%
+    );
+
+  color: #ffffff;
+border: 1px solid white;
+  text-decoration: none;
+
+  box-sizing: border-box;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   SIDEBAR PHONE CIRCLE
+========================================================= */
+
+.sidebarPhoneCircle {
+  width: 32px;
+  height: 32px;
+
+  border-radius: 50%;
+
+  background:#c3d8e4;
+   
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+}
+
+
+/* =========================================================
+   SIDEBAR PHONE ICON
+========================================================= */
+
+.sidebarPhoneIcon {
+  width: 15px;
+  height: 15px;
+
+  fill: #096faa;
+}
+
+
+/* =========================================================
+   SIDEBAR CALL TEXT
+========================================================= */
+
+.sidebarCallText {
+  font-family:
+    Arial,
+    Helvetica,
+    sans-serif !important;
+
+  font-size: 12px;
+
+  font-weight: 600;
+
+  white-space: nowrap;
+
+  letter-spacing: 0;
+}
+
+
+/* =========================================================
+   SIDEBAR GET IN TOUCH
+========================================================= */
+
+.sidebarGetTouch {
+  width: 100%;
+
+  height: 42px;
+
+  padding: 0 14px;
+
+  border:
+    1px solid rgba(255, 255, 255, 0.9);
+
+  border-radius: 25px;
+
+  background: transparent;
+
+  color: #ffffff;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 6px;
+
+  font-family:
+    "Times New Roman",
+    Times,
+    serif !important;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  white-space: nowrap;
+
+  cursor: pointer;
+
+  box-sizing: border-box;
+}
+
+
+.sidebarGetTouch:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+
+/* =========================================================
+   SIDEBAR ARROW
+========================================================= */
+
+.sidebarArrowIcon {
+  width: 13px;
+  height: 13px;
+
+  fill: none;
+
+  stroke: currentColor;
+
+  stroke-width: 2;
+
+  stroke-linecap: round;
+
+  stroke-linejoin: round;
+}
+
+
+/* =========================================================
+   LARGE DESKTOP
+   1600px+
+========================================================= */
+
+@media (min-width: 1600px) {
+
+  .navbar {
+    height: 80px;
+  }
+
+
+  .navbarInner {
+    padding-left: 3.3vw;
+    padding-right: 3.3vw;
+  }
+
+
+  .logo {
+    width: 180px;
+
+    height: auto;
+
+    transform: scale(1.30);
+
+    transform-origin: left center;
+  }
+
+
+  .desktopMenu {
+    gap: 34px;
+
+    margin-right: 0;
+  }
+
+
+  .desktopMenuItem {
+    font-size: 21px;
+  }
+
+
+  .desktopActions {
+    gap: 10px;
+
+    margin-left: 20px;
+  }
+
+
+  .callButton {
+    width: 220px;
+
+    height: 44px;
+
+    font-size: 14px;
+  }
+
+
+  .callText {
+    font-size: 13px;
+  }
+
+
+  .getTouchButton {
+    width: 145px;
+
+    height: 42px;
+
+    font-size: 15px;
+  }
+
+}
+
+
+/* =========================================================
+   LAPTOP
+   1280px - 1599px
+========================================================= */
+
+@media (min-width: 1280px) and (max-width: 1599px) {
+
+  .navbar {
+    height: 80px;
+  }
+
+
+  .navbarInner {
+    padding-left: 3vw;
+    padding-right: 3vw;
+  }
+
+
+  .logo {
+    width: 180px;
+
+    height: auto;
+
+    transform: scale(1.30);
+
+    transform-origin: left center;
+  }
+
+
+  .desktopMenu {
+    gap: 26px;
+
+    margin-right: 0;
+  }
+
+
+  .desktopMenuItem {
+    font-size: 19px;
+  }
+
+
+  .desktopActions {
+    gap: 8px;
+
+    margin-left: 16px;
+  }
+
+
+  .callButton {
+    width: 205px;
+
+    height: 43px;
+
+    font-size: 13px;
+  }
+
+
+  .callText {
+    font-size: 12px;
+  }
+
+
+  .getTouchButton {
+    width: 138px;
+
+    height: 41px;
+
+    font-size: 14px;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL LAPTOP / DESKTOP
+   1025px - 1279px
+========================================================= */
+
+@media (min-width: 1025px) and (max-width: 1279px) {
+
+  .navbar {
+    height: 75px;
+  }
+
+
+  .navbarInner {
+    padding-left: 25px;
+    padding-right: 25px;
+  }
+
+
+  .logo {
+    width: 180px;
+
+    height: auto;
+
+    transform: scale(1.30);
+
+    transform-origin: left center;
+  }
+
+
+  .desktopMenu {
+    gap: 17px;
+
+    margin-right: 0;
+  }
+
+
+  .desktopMenuItem {
+    font-size: 17px;
+  }
+
+
+  .desktopActions {
+    gap: 6px;
+
+    margin-left: 12px;
+  }
+
+
+  .callButton {
+    width: 190px;
+
+    height: 40px;
+
+    gap: 5px;
+
+    padding: 0 9px 0 5px;
+
+    font-size: 12px;
+  }
+
+
+  .phoneCircle {
+    width: 30px;
+    height: 30px;
+  }
+
+
+  .phoneIcon {
+    width: 14px;
+    height: 14px;
+  }
+
+
+  .callText {
+    font-size: 11px;
+  }
+
+
+  .getTouchButton {
+    width: 125px;
+
+    height: 39px;
+
+    padding: 0 9px;
+
+    gap: 4px;
+
+    font-size: 13px;
+  }
+
+
+  .arrowIcon {
+    width: 12px;
+    height: 12px;
+  }
+
+}
+
+
+/* =========================================================
+   TABLET
+   768px - 1024px
+========================================================= */
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+  .navbar {
+    height: 78px;
+  }
+
+
+  .navbarInner {
+    padding: 0 28px;
+  }
+
+
+  .logo {
+    width: 190px;
+  }
+
+
+  .desktopMenu {
+    display: none;
+  }
+
+
+  .desktopActions {
+    display: none;
+  }
+
+
+  .hamburger {
+    display: block;
+  }
+
+
+  /* TABLET SIDEBAR */
+
+  .sidebar {
+    width: 47%;
+
+    min-width: 330px;
+
+    max-width: 430px;
+
+    top: 0;
+    right: 0;
+    bottom: 0;
+
+    height: 100vh;
+    height: 100dvh;
+
+    overflow: hidden;
+  }
+
+
+  .sidebarMenu {
+    margin-top: 76px;
+
+    padding: 0 28px;
+  }
+
+
+  .sidebarMenuItem {
+    min-height: 55px;
+
+    font-size: 18px;
+  }
+
+
+  .sidebarActions {
+    padding: 20px 28px 24px;
+
+    gap: 10px;
+  }
+
+
+  .sidebarCallButton {
+    height: 46px;
+  }
+
+
+  .sidebarCallText {
+    font-size: 14px;
+  }
+
+
+  .sidebarGetTouch {
+    height: 44px;
+
+    font-size: 16px;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   0px - 767px
+========================================================= */
+
+@media (max-width: 767px) {
+
+  .navbar {
+    height: 70px;
+  }
+
+
+  .navbarInner {
+    padding: 0 17px;
+  }
+
+
+  .logo {
+    width: 128px;
+  }
+
+
+  .desktopMenu {
+    display: none;
+  }
+
+
+  .desktopActions {
+    display: none;
+  }
+
+
+  .hamburger {
+    display: block;
+  }
+
+
+  /* MOBILE SIDEBAR */
+
+  .sidebar {
+    width: 73%;
+
+    min-width: 0;
+
+    max-width: none;
+
+    top: 0;
+    right: 0;
+    bottom: 0;
+
+    height: 100vh;
+    height: 100dvh;
+
+    overflow: hidden;
+  }
+
+
+  .sidebarMenu {
+    margin-top: 62px;
+
+    padding: 0 18px;
+  }
+
+
+  .sidebarMenuItem {
+    min-height: 43px;
+
+    font-size: 14px;
+  }
+
+
+  .sidebarActions {
+    padding: 16px 18px 20px;
+
+    gap: 9px;
+  }
+
+
+  .sidebarCallButton {
+    height: 41px;
+
+    padding: 0 10px 0 6px;
+
+    gap: 7px;
+  }
+
+
+  .sidebarPhoneCircle {
+    width: 30px;
+    height: 30px;
+  }
+
+
+  .sidebarPhoneIcon {
+    width: 14px;
+    height: 14px;
+  }
+
+
+  .sidebarCallText {
+    font-size: 11px;
+  }
+
+
+  .sidebarGetTouch {
+    height: 40px;
+
+    font-size: 14px;
+  }
+
+
+  .closeButton {
+    top: 17px;
+
+    right: 10px;
+  }
+
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE
+   360px and below
+========================================================= */
+
+@media (max-width: 360px) {
+
+  .navbar {
+    height: 64px;
+  }
+
+
+  .navbarInner {
+    padding: 0 13px;
+  }
+
+
+  .logo {
+    width: 115px;
+  }
+
+
+  .hamburger {
+    width: 40px;
+
+    height: 40px;
+  }
+
+
+  .hamburger span {
+    width: 23px;
+  }
+
+
+  /* SIDEBAR */
+
+  .sidebar {
+    width: 76%;
+
+    top: 0;
+    right: 0;
+    bottom: 0;
+
+    height: 100vh;
+    height: 100dvh;
+  }
+
+
+  .sidebarMenu {
+    padding: 0 14px;
+
+    margin-top: 57px;
+  }
+
+
+  .sidebarMenuItem {
+    min-height: 40px;
+
+    font-size: 13px;
+  }
+
+
+  .sidebarActions {
+    padding: 13px 14px 17px;
+
+    gap: 8px;
+  }
+
+
+  .sidebarCallButton {
+    height: 39px;
+
+    padding: 0 8px 0 5px;
+
+    gap: 6px;
+  }
+
+
+  .sidebarPhoneCircle {
+    width: 28px;
+    height: 28px;
+  }
+
+
+  .sidebarPhoneIcon {
+    width: 13px;
+    height: 13px;
+  }
+
+
+  .sidebarCallText {
+    font-size: 10px;
+  }
+
+
+  .sidebarGetTouch {
+    height: 38px;
+
+    font-size: 13px;
+  }
+
+}
+
+
+/* =========================================================
+   LARGE MOBILE
+   500px - 767px
+========================================================= */
+
+@media (min-width: 500px) and (max-width: 767px) {
+
+  .sidebar {
+    width: 58%;
+
+    max-width: 390px;
+  }
+
+
+  .sidebarMenu {
+    padding: 0 22px;
+  }
+
+
+  .sidebarMenuItem {
+    min-height: 48px;
+
+    font-size: 15px;
+  }
+
+
+  .sidebarActions {
+    padding: 16px 22px 20px;
+  }
+
+
+  .sidebarCallText {
+    font-size: 12px;
+  }
+
+
+  .sidebarGetTouch {
+    height: 41px;
+
+    font-size: 14px;
+  }
+
+}

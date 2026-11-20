@@ -1,0 +1,1511 @@
+/* =====================================================
+   ABOUT PAGE
+===================================================== */
+
+.aboutPage{
+    width:100%;
+    overflow:hidden;
+    background:#fff;
+    font-family:"Poppins",sans-serif;
+}
+
+
+/* =====================================================
+   COMMON CONTAINER
+===================================================== */
+
+.container{
+    width:100%;
+    box-sizing:border-box;
+}
+
+
+/* =====================================================
+   ABOUT SECTION
+===================================================== */
+
+.aboutSection{
+    width:100%;
+    padding:60px 0;
+    padding-left:50px;
+    background:#fff;
+}
+
+.aboutSection .container{
+    display:grid;
+    grid-template-columns:1.1fr .9fr;
+    gap:55px;
+    padding-right:50px;
+    align-items:center;
+}
+
+
+/* =====================================================
+   SMALL HEADING
+===================================================== */
+
+.smallHeading{
+    color:#096faa;
+    font-size:17px;
+    letter-spacing:3px;
+    font-weight:700;
+    text-transform:uppercase;
+}
+
+
+/* =====================================================
+   MAIN ABOUT HEADING
+===================================================== */
+
+.aboutContent h2{
+    font-family:"Cormorant Garamond",serif;
+    margin-top:20px;
+
+    font-size:46px;
+
+    font-weight:700;
+
+    color:#111;
+
+    line-height:1.15;
+}
+
+.aboutContent h2 span{
+    color:#096faa;
+    font-family:"Cormorant Garamond",serif;
+    font-weight:700;
+}
+
+
+/* =====================================================
+   HEADING LINE
+===================================================== */
+
+.headingLine{
+    width:95px;
+    height:5px;
+
+    background:linear-gradient(
+        90deg,
+        #06486e 30%,
+        #2c99d8 80%,
+        #096faa 95%
+    );
+
+    border-radius:50px;
+
+    margin:30px 0;
+}
+
+
+/* =====================================================
+   ABOUT DESCRIPTION
+===================================================== */
+
+.aboutContent p{
+    margin-bottom:14px;
+
+    color:#161616;
+
+    font-family:"Cormorant Infant",serif;
+
+    font-size:22px;
+
+    font-weight:700;
+
+    line-height:1.55;
+}
+
+
+/* =====================================================
+   ABOUT FEATURES
+===================================================== */
+
+.aboutFeatures{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+
+    gap:18px;
+
+    margin-top:32px;
+}
+
+.feature{
+    display:flex;
+    align-items:center;
+
+    gap:12px;
+
+    padding:18px;
+
+    border-radius:4px;
+
+    background:#F8F8F8;
+
+    transition:.35s;
+}
+
+.feature:hover{
+    transform:translateY(-5px);
+    background:#111;
+    color:#fff;
+}
+
+.feature svg{
+    color:#096faa;
+
+    font-size:20px;
+
+    flex-shrink:0;
+}
+
+.feature span{
+    font-size:21px;
+
+    font-weight:700;
+
+    font-family:"Cormorant Infant",serif;
+}
+
+
+/* =====================================================
+   ABOUT IMAGE
+===================================================== */
+
+.aboutImage{
+    position:relative;
+
+    width:100%;
+    max-width:620px;
+
+    height:500px;
+
+    margin-left:auto;
+
+    overflow:hidden;
+
+    border-radius:24px;
+}
+
+.aboutImage img{
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    object-position:center;
+
+    display:block;
+
+    border-radius:10px;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.15);
+}
+
+
+/* =====================================================
+   RERA SECTION
+===================================================== */
+
+.reraSection{
+    padding:0 0 55px;
+    margin-left: 20px;
+     margin-right: 20px;
+    background:#fff;
+}
+
+.reraCard{
+    position:relative;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    gap:15px;
+
+    background:linear-gradient(
+        90deg,
+        #F8FBFF,
+        #EEF5FF
+    );
+
+    border:1px solid #DCE8FA;
+
+    border-radius:8px;
+
+    padding:12px 30px;
+
+    overflow:hidden;
+}
+
+.reraCard::before{
+    content:"";
+
+    position:absolute;
+
+    width:200px;
+    height:200px;
+
+    right:-120px;
+    top:-120px;
+
+    background:linear-gradient(
+        90deg,
+        #06486e 30%,
+        #2c99d8 80%,
+        #096faa 95%
+    );
+
+    opacity:.08;
+
+    border-radius:50%;
+}
+
+
+/* =====================================================
+   RERA ICON
+===================================================== */
+
+.reraIcon{
+    width:68px;
+    height:68px;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    box-shadow:0 6px 18px rgba(0,0,0,.08);
+
+    flex-shrink:0;
+
+    position:relative;
+    z-index:2;
+}
+
+.reraIcon img{
+    width:44px;
+    height:44px;
+
+    object-fit:contain;
+}
+
+
+/* =====================================================
+   RERA TEXT
+===================================================== */
+
+.reraText{
+    display:flex;
+    align-items:center;
+
+    position:relative;
+    z-index:2;
+}
+
+.reraText p{
+    margin:0;
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:20px;
+
+    color:#030000;
+
+    display:flex;
+    align-items:center;
+
+    gap:7px;
+
+    font-weight:700;
+
+    white-space:nowrap;
+
+    line-height:1.3;
+}
+
+.reraText span{
+    font-weight:700;
+}
+
+.reraText strong{
+    color:#0D4F9A;
+
+    font-weight:800;
+}
+
+
+/* =====================================================
+   SERVICES
+===================================================== */
+
+.services{
+    padding:0 0 55px;
+    background:#fff;
+}
+
+.services .container{
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:22px;
+}
+
+.serviceCard{
+    position:relative;
+    overflow:hidden;
+
+    padding:42px 35px;
+
+    border-radius:12px;
+
+    background:linear-gradient(
+        135deg,
+        #0A3D7A 0%,
+        #0C5AA6 55%,
+        #0F6FC7 100%
+    );
+
+    color:#fff;
+
+    border:1px solid rgba(255,255,255,.15);
+
+    transition:.35s;
+}
+
+.serviceCard:hover{
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 50px rgba(0,0,0,.18);
+}
+
+.serviceCard::after{
+    content:"";
+
+    position:absolute;
+
+    right:0;
+    top:0;
+
+    width:140px;
+    height:140px;
+
+    background:url("/about/dots.webp");
+
+    background-size:cover;
+
+    opacity:.18;
+}
+
+.serviceIcon{
+    width:72px;
+    height:72px;
+
+    border:2px solid rgba(255,255,255,.35);
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    margin-bottom:26px;
+
+    transition:.35s;
+}
+
+.serviceIcon svg{
+    font-size:35px;
+    color:#fff;
+}
+
+.serviceCard:hover .serviceIcon{
+    transform:rotate(8deg) scale(1.08);
+    border-color:#fff;
+}
+
+.serviceCard h3{
+    font-size:28px;
+
+    font-weight:800;
+
+    font-family:"Cormorant Infant",serif;
+
+    color:#fff;
+
+    line-height:1.35;
+
+    margin-bottom:18px;
+}
+
+.serviceCard p{
+    font-size:21px;
+
+    line-height:1.55;
+
+    font-weight:700;
+
+    color:rgba(255,255,255,.92);
+
+    font-family:"Cormorant Infant",serif;
+
+    margin-bottom:35px;
+}
+
+.serviceCard::before{
+    content:"";
+
+    position:absolute;
+
+    left:35px;
+    bottom:30px;
+
+    width:50px;
+    height:3px;
+
+    background:#fff;
+
+    border-radius:50px;
+}
+
+
+/* =====================================================
+   VISION & MISSION
+===================================================== */
+
+.visionMission{
+    width:100%;
+}
+
+.vmWrapper{
+    position:relative;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:0;
+
+    align-items:stretch;
+}
+
+.centerCircle{
+    position:absolute;
+
+    left:50%;
+    top:50%;
+
+    transform:translate(-50%,-50%);
+
+    width:115px;
+    height:115px;
+
+    background:#fff;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    border:2px solid #F4F7FC;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.12);
+
+    z-index:100;
+}
+
+.vmWrapper::before{
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+    top:0;
+
+    transform:translateX(-50%);
+
+    width:1px;
+    height:100%;
+
+    background:#E7ECF3;
+
+    z-index:1;
+}
+
+.centerCircle svg{
+    font-size:44px;
+    color:#0D4F9A;
+}
+
+.bgIcon{
+    position:absolute;
+
+    left:25px;
+    top:25px;
+
+    font-size:85px;
+
+    color:#EEF3FA;
+}
+
+.vmCard{
+    position:relative;
+
+    background:linear-gradient(
+        180deg,
+        #d6d5d5,
+        #F7FAFF
+    );
+
+    padding:48px;
+
+    min-height:350px;
+
+    border-radius:8px;
+
+    border:1px solid #EDF1F7;
+}
+
+.vmCard h2{
+    font-size:34px;
+
+    font-family:"Cormorant Infant",serif;
+
+    text-align:center;
+
+    margin-top:20px;
+
+    font-weight:800;
+}
+
+.vmCard h2 span{
+    font-family:"Cormorant Infant",serif;
+
+    font-size:34px;
+
+    color:#0D4F9A;
+
+    font-weight:800;
+}
+
+.vmLine{
+    width:45px;
+
+    height:3px;
+
+    margin:15px auto 25px;
+
+    background:#0D4F9A;
+}
+
+.vmCard p{
+    text-align:center;
+
+    font-family:"Cormorant Infant",serif;
+
+    font-size:21px;
+
+    line-height:1.55;
+
+    font-weight:700;
+
+    color:#050000;
+}
+
+
+/* =====================================================
+   STATS
+===================================================== */
+
+.statsSection{
+    padding:5px 0;
+
+    background:
+        linear-gradient(
+            rgba(8,44,89,0.88),
+            rgba(8,44,89,0.88)
+        ),
+        url("/hero.webp");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-attachment:fixed;
+
+    background-repeat:no-repeat;
+}
+
+.statsSection .container{
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:0;
+}
+
+.statCard{
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:flex-start;
+
+    padding:32px;
+
+    border-right:1px solid rgba(255,255,255,.18);
+}
+
+.statIcon{
+    width:62px;
+    height:62px;
+
+    border:2px solid rgba(255,255,255,.45);
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    flex-shrink:0;
+}
+
+.statIcon svg{
+    font-size:29px;
+    color:#fff;
+}
+
+.statCard:hover{
+    transform:translateY(-10px);
+    border-color:#b1b3af;
+}
+
+.statCard img{
+    width:60px;
+    margin-bottom:20px;
+}
+
+.statCard h2{
+    font-size:44px;
+
+    font-family:"Cormorant Infant",serif;
+
+    font-weight:700;
+
+    color:#fff;
+
+    margin:0 0 8px;
+}
+
+.statCard h4{
+    font-size:22px;
+
+    font-family:"Cormorant Infant",serif;
+
+    color:#fff;
+
+    font-weight:800;
+
+    margin-bottom:4px;
+}
+
+.statCard p{
+    font-size:19px;
+
+    font-family:"Cormorant Infant",serif;
+
+    font-weight:700;
+
+    color:#eff1f3;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width:1200px){
+
+    .container{
+        padding:0 30px;
+    }
+
+    .aboutSection{
+        padding-left:30px;
+    }
+
+    .aboutSection .container{
+        gap:45px;
+        padding-right:30px;
+    }
+
+    .aboutContent h2{
+        font-size:44px;
+    }
+
+    .aboutContent p{
+        font-size:21px;
+    }
+
+    .feature span{
+        font-size:20px;
+    }
+
+    .reraText p{
+        font-size:32px;
+    }
+
+    .serviceCard h3{
+        font-size:26px;
+    }
+
+    .serviceCard p{
+        font-size:20px;
+    }
+
+    .statCard h2{
+        font-size:44px;
+    }
+}
+
+
+/* =====================================================
+   SMALL TABLET
+===================================================== */
+
+@media (max-width:992px){
+
+    .hero{
+        min-height:80vh;
+    }
+
+    .aboutSection{
+        padding:80px 0;
+    }
+
+    .aboutSection .container{
+        grid-template-columns:1fr;
+        padding:0 30px;
+    }
+
+    .aboutImage{
+        order:-1;
+        max-width:650px;
+        margin:auto;
+    }
+
+    .aboutContent h2{
+        font-size:42px;
+    }
+
+    .aboutContent p{
+        font-size:21px;
+        line-height:1.6;
+    }
+
+    .aboutFeatures{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .services .container{
+        grid-template-columns:1fr;
+        padding:0 30px;
+    }
+
+    .serviceCard{
+        max-width:650px;
+        margin:auto;
+        width:100%;
+        box-sizing:border-box;
+    }
+
+    .serviceCard h3{
+        font-size:28px;
+    }
+
+    .serviceCard p{
+        font-size:21px;
+    }
+
+    .vmWrapper{
+        grid-template-columns:1fr;
+        gap:25px;
+    }
+
+    .vmWrapper::before{
+        display:none;
+    }
+
+    .vmCard{
+        width:100%;
+        box-sizing:border-box;
+    }
+
+    .centerCircle{
+        position:static;
+        transform:none;
+
+        width:95px;
+        height:95px;
+
+        margin:0 auto;
+
+        order:2;
+    }
+
+    .statsSection .container{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+
+/* =====================================================
+   MOBILE - ALL SCREEN SIZES
+===================================================== */
+
+@media (max-width:768px){
+
+    .container{
+        padding:0 20px;
+    }
+
+
+    /* ABOUT */
+
+    .aboutSection{
+        padding:65px 0;
+    }
+
+    .aboutSection .container{
+        padding:0 20px;
+    }
+
+    .smallHeading{
+        font-size:16px;
+        letter-spacing:2.5px;
+        font-weight:700;
+    }
+
+    .aboutContent h2{
+        font-size:36px;
+        line-height:1.2;
+        font-weight:700;
+    }
+
+    .aboutContent p{
+        font-size:20px;
+        line-height:1.65;
+        font-weight:700;
+    }
+
+    .aboutFeatures{
+        grid-template-columns:1fr;
+        gap:14px;
+    }
+
+    .feature{
+        padding:17px;
+    }
+
+    .feature span{
+        font-size:20px;
+        font-weight:700;
+    }
+
+    .feature svg{
+        font-size:20px;
+    }
+
+
+    /* RERA */
+
+    .reraSection{
+        padding:0 0 45px;
+    }
+
+    .reraSection .container{
+        padding:0 20px;
+    }
+
+    .reraCard{
+        width:100%;
+        box-sizing:border-box;
+
+        display:flex;
+        flex-direction:column;
+
+        align-items:center;
+        justify-content:center;
+
+        gap:16px;
+
+        padding:28px 18px;
+
+        text-align:center;
+
+        overflow:hidden;
+
+        border-radius:16px;
+    }
+
+    .reraIcon{
+        width:68px;
+        height:68px;
+    }
+
+    .reraIcon img{
+        width:42px;
+        height:42px;
+    }
+
+    .reraText{
+        width:100%;
+
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .reraText p{
+        width:100%;
+
+        margin:0;
+
+        display:flex;
+        flex-wrap:wrap;
+
+        justify-content:center;
+        align-items:center;
+
+        gap:5px 7px;
+
+        text-align:center;
+
+        font-family:"Cormorant Garamond",serif;
+
+        font-size:clamp(21px,5vw,27px);
+
+        line-height:1.45;
+
+        font-weight:700;
+
+        white-space:normal;
+
+        overflow-wrap:break-word;
+        word-break:normal;
+    }
+
+    .reraText span{
+        display:inline;
+        font-weight:700;
+    }
+
+    .reraText strong{
+        display:inline;
+        font-weight:800;
+        white-space:nowrap;
+    }
+
+
+    /* SERVICES */
+
+    .services{
+        padding-bottom:50px;
+    }
+
+    .services .container{
+        padding:0 20px;
+    }
+
+    .serviceCard{
+        padding:38px 25px;
+    }
+
+    .serviceIcon{
+        width:70px;
+        height:70px;
+    }
+
+    .serviceIcon svg{
+        font-size:34px;
+    }
+
+    .serviceCard h3{
+        font-size:27px;
+        font-weight:800;
+    }
+
+    .serviceCard p{
+        font-size:20px;
+        line-height:1.65;
+        font-weight:700;
+    }
+
+
+    /* VISION MISSION */
+
+    .vmWrapper{
+        gap:25px;
+    }
+
+    .vmCard{
+        padding:34px 22px;
+        min-height:auto;
+    }
+
+    .vmCard h2,
+    .vmCard h2 span{
+        font-size:30px;
+        font-weight:800;
+    }
+
+    .vmCard p{
+        font-size:19px;
+        line-height:1.65;
+        font-weight:700;
+    }
+
+    .centerCircle{
+        width:90px;
+        height:90px;
+    }
+
+    .centerCircle svg{
+        font-size:34px;
+    }
+
+
+    /* STATS */
+
+    .statsSection{
+        padding:50px 15px;
+        background-attachment:scroll;
+    }
+
+    .statsSection .container{
+        display:grid;
+        grid-template-columns:repeat(2,1fr);
+        gap:16px;
+    }
+
+    .statCard{
+        padding:25px 15px;
+
+        border:none;
+        border-radius:14px;
+
+        background:rgba(255,255,255,.06);
+
+        align-items:center;
+        justify-content:center;
+
+        text-align:center;
+    }
+
+    .statIcon{
+        width:58px;
+        height:58px;
+        margin-bottom:12px;
+    }
+
+    .statIcon svg{
+        font-size:25px;
+    }
+
+    .statCard h2{
+        font-size:34px;
+        font-weight:700;
+    }
+
+    .statCard h4{
+        font-size:19px;
+        font-weight:800;
+    }
+
+    .statCard p{
+        font-size:16px;
+        font-weight:700;
+        line-height:1.5;
+    }
+}
+
+
+/* =====================================================
+   MOBILE - 480px
+===================================================== */
+
+@media (max-width:480px){
+
+    .container{
+        padding:0 15px;
+    }
+
+    .aboutSection{
+        padding:60px 0;
+    }
+
+    .aboutSection .container{
+        padding:0 18px;
+    }
+
+    .smallHeading{
+        font-size:15px;
+    }
+
+    .aboutContent h2{
+        font-size:32px;
+        line-height:1.2;
+    }
+
+    .aboutContent p{
+        font-size:19px;
+        line-height:1.65;
+    }
+
+    .headingLine{
+        margin:22px 0;
+    }
+
+    .feature{
+        padding:16px;
+    }
+
+    .feature span{
+        font-size:19px;
+    }
+
+
+    /* RERA */
+
+    .reraSection{
+        padding:0 0 40px;
+    }
+
+    .reraSection .container{
+        padding:0 15px;
+    }
+
+    .reraCard{
+        padding:26px 14px;
+        gap:15px;
+        border-radius:15px;
+    }
+
+    .reraIcon{
+        width:65px;
+        height:65px;
+    }
+
+    .reraIcon img{
+        width:40px;
+        height:40px;
+    }
+
+    .reraText p{
+        font-size:clamp(21px,5.5vw,25px);
+        line-height:1.5;
+        font-weight:700;
+        gap:4px 6px;
+    }
+
+
+    /* SERVICES */
+
+    .serviceCard{
+        padding:34px 20px;
+        border-radius:18px;
+    }
+
+    .serviceCard h3{
+        font-size:25px;
+    }
+
+    .serviceCard p{
+        font-size:19px;
+        line-height:1.65;
+    }
+
+
+    /* VISION MISSION */
+
+    .vmCard{
+        padding:30px 18px;
+    }
+
+    .vmCard h2,
+    .vmCard h2 span{
+        font-size:27px;
+    }
+
+    .vmCard p{
+        font-size:18px;
+        line-height:1.65;
+    }
+
+    .bgIcon{
+        font-size:55px;
+        top:18px;
+        left:18px;
+    }
+
+    .centerCircle{
+        width:78px;
+        height:78px;
+    }
+
+    .centerCircle svg{
+        font-size:29px;
+    }
+
+
+    /* STATS */
+
+    .statsSection{
+        padding:42px 15px;
+    }
+
+    .statsSection .container{
+        grid-template-columns:repeat(2,1fr);
+        gap:12px;
+    }
+
+    .statCard{
+        padding:20px 10px;
+    }
+
+    .statIcon{
+        width:50px;
+        height:50px;
+    }
+
+    .statIcon svg{
+        font-size:21px;
+    }
+
+    .statCard h2{
+        font-size:28px;
+    }
+
+    .statCard h4{
+        font-size:17px;
+    }
+
+    .statCard p{
+        font-size:14px;
+    }
+}
+
+
+/* =====================================================
+   VERY SMALL MOBILE - 375px
+===================================================== */
+
+@media (max-width:375px){
+
+    .aboutContent h2{
+        font-size:29px;
+    }
+
+    .aboutContent p{
+        font-size:18px;
+    }
+
+    .feature span{
+        font-size:18px;
+    }
+
+
+    /* RERA */
+
+    .reraSection .container{
+        padding:0 12px;
+    }
+
+    .reraCard{
+        padding:24px 10px;
+        gap:14px;
+    }
+
+    .reraIcon{
+        width:62px;
+        height:62px;
+    }
+
+    .reraIcon img{
+        width:38px;
+        height:38px;
+    }
+
+    .reraText p{
+        font-size:20px;
+        line-height:1.5;
+        font-weight:700;
+    }
+
+
+    /* SERVICES */
+
+    .serviceCard h3{
+        font-size:23px;
+    }
+
+    .serviceCard p{
+        font-size:18px;
+    }
+
+
+    /* VISION */
+
+    .vmCard h2,
+    .vmCard h2 span{
+        font-size:25px;
+    }
+
+    .vmCard p{
+        font-size:17px;
+    }
+
+
+    /* STATS */
+
+    .statCard h2{
+        font-size:26px;
+    }
+
+    .statCard h4{
+        font-size:16px;
+    }
+
+    .statCard p{
+        font-size:13px;
+    }
+}
+
+
+/* =====================================================
+   EXTRA SMALL MOBILE - 320px
+===================================================== */
+
+@media (max-width:340px){
+
+    .aboutContent h2{
+        font-size:27px;
+    }
+
+    .aboutContent p{
+        font-size:17px;
+    }
+
+    .feature span{
+        font-size:17px;
+    }
+
+
+    .reraSection .container{
+        padding:0 10px;
+    }
+
+    .reraCard{
+        padding:22px 8px;
+    }
+
+    .reraText p{
+        font-size:19px;
+        line-height:1.5;
+    }
+
+    .reraIcon{
+        width:58px;
+        height:58px;
+    }
+
+    .reraIcon img{
+        width:35px;
+        height:35px;
+    }
+
+    .serviceCard h3{
+        font-size:22px;
+    }
+
+    .serviceCard p{
+        font-size:17px;
+    }
+}
+
+
+/* =====================================================
+   LARGE DESKTOP
+===================================================== */
+
+@media (min-width:1600px){
+
+    .container{
+        max-width:1450px;
+    }
+
+    .aboutContent h2{
+        font-size:58px;
+    }
+
+    .aboutContent p{
+        font-size:24px;
+        line-height:1.6;
+    }
+
+    .smallHeading{
+        font-size:18px;
+    }
+
+    .feature span{
+        font-size:23px;
+    }
+
+    .reraText p{
+        font-size:38px;
+    }
+
+    .serviceCard{
+        padding:55px 40px;
+    }
+
+    .serviceCard h3{
+        font-size:31px;
+    }
+
+    .serviceCard p{
+        font-size:23px;
+    }
+
+    .vmCard h2,
+    .vmCard h2 span{
+        font-size:38px;
+    }
+
+    .vmCard p{
+        font-size:23px;
+    }
+
+    .statCard h2{
+        font-size:60px;
+    }
+
+    .statCard h4{
+        font-size:24px;
+    }
+
+    .statCard p{
+        font-size:20px;
+    }
+}

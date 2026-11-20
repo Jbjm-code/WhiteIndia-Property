@@ -1,0 +1,780 @@
+/* =========================================================
+   PRIVACY POLICY PAGE
+========================================================= */
+
+.privacyPage {
+  width: 100%;
+  min-height: 100vh;
+  background: #ffffff;
+  color: #172337;
+  box-sizing: border-box;
+
+  padding-top: 90px;
+  padding-bottom: 65px;
+
+  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.heroHeader {
+  width: 100%;
+  background: #ffffff;
+  padding: 42px 25px 35px;
+  box-sizing: border-box;
+  border-bottom: 1px solid #e4ebf3;
+}
+
+.headerInner {
+  width: 100%;
+  max-width: 1050px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.brandLabel {
+  display: block;
+
+  color: #0d47a1;
+
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+
+  letter-spacing: 3px;
+
+  margin-bottom: 9px;
+}
+
+.headerInner h1 {
+  margin: 0;
+
+  color: #071a35;
+
+  font-size: 46px;
+  line-height: 1.1;
+
+  font-weight: 700;
+}
+
+.headerInner h1 span {
+  color: #0d72c7;
+}
+
+.headerLine {
+  width: 60px;
+  height: 3px;
+
+  margin: 15px auto 14px;
+
+  background: linear-gradient(
+    90deg,
+    #0d47a1,
+    #2c7be5
+  );
+
+  border-radius: 10px;
+}
+
+.headerDescription {
+  max-width: 680px;
+
+  margin: 0 auto;
+
+  color: #536275;
+
+  font-size: 17px;
+  line-height: 1.6;
+
+  font-weight: 500;
+}
+
+.updatedDate {
+  margin-top: 13px;
+
+  color: #718094;
+
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+}
+
+.updatedDate strong {
+  color: #173d62;
+}
+
+
+/* =========================================================
+   MAIN CONTENT
+========================================================= */
+
+.contentWrapper {
+  width: 100%;
+  max-width: 1020px;
+
+  margin: 0 auto;
+
+  padding: 35px 30px 0;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   WEBSITE INFORMATION
+========================================================= */
+
+.websiteInfo {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 14px 20px;
+
+  margin-bottom: 35px;
+
+  background: #f7faff;
+
+  border-left: 3px solid #0d72c7;
+
+  border-radius: 4px;
+}
+
+.websiteLabel {
+  color: #173d62;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.websiteInfo a {
+  color: #0879bd;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 13px;
+
+  text-decoration: none;
+
+  transition: 0.3s ease;
+}
+
+.websiteInfo a:hover {
+  color: #0d47a1;
+  text-decoration: underline;
+}
+
+
+/* =========================================================
+   POLICY SECTION
+========================================================= */
+
+.policySection {
+  margin-bottom: 32px;
+
+  padding-bottom: 30px;
+
+  border-bottom: 1px solid #e8edf3;
+}
+
+.policySection:last-of-type {
+  border-bottom: none;
+}
+
+
+/* =========================================================
+   SECTION HEADING
+========================================================= */
+
+.sectionHeading {
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  margin-bottom: 14px;
+}
+
+.sectionNumber {
+  flex-shrink: 0;
+
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #f0f6ff;
+
+  border: 1px solid #d3e4f7;
+
+  color: #0d5fa8;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  letter-spacing: 0.5px;
+}
+
+.sectionHeading h2 {
+  margin: 0;
+
+  color: #071a35;
+
+  font-size: 24px;
+  line-height: 1.2;
+
+  font-weight: 700;
+}
+
+.headingLine {
+  display: block;
+
+  width: 40px;
+  height: 2px;
+
+  margin-top: 6px;
+
+  background: #0d72c7;
+
+  border-radius: 10px;
+}
+
+
+/* =========================================================
+   PARAGRAPH
+========================================================= */
+
+.policySection > p {
+  margin: 0;
+
+  padding-left: 56px;
+
+  color: #465467;
+
+  font-size: 16px;
+
+  line-height: 1.75;
+
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   CONTACT SECTION
+========================================================= */
+
+.contactSection {
+  padding-bottom: 25px;
+}
+
+.contactIntro {
+  margin-bottom: 20px !important;
+}
+
+.contactDetails {
+  margin-left: 56px;
+
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  border: 1px solid #dce7f1;
+
+  border-radius: 10px;
+
+  overflow: hidden;
+
+  background: #ffffff;
+
+  box-shadow: 0 6px 20px rgba(13, 71, 161, 0.05);
+}
+
+.contactItem {
+  min-height: 90px;
+
+  padding: 18px 20px;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+
+  border-right: 1px solid #e3ebf3;
+  border-bottom: 1px solid #e3ebf3;
+
+  box-sizing: border-box;
+}
+
+.contactItem:nth-child(2n) {
+  border-right: none;
+}
+
+.contactItem:nth-child(3),
+.contactItem:nth-child(4) {
+  border-bottom: none;
+}
+
+.contactLabel {
+  margin-bottom: 5px;
+
+  color: #718094;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 10px;
+
+  font-weight: 700;
+
+  text-transform: uppercase;
+
+  letter-spacing: 1px;
+}
+
+.contactItem strong {
+  color: #172337;
+
+  font-size: 16px;
+
+  font-weight: 700;
+}
+
+.contactItem a {
+  color: #0879bd;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 13px;
+
+  text-decoration: none;
+
+  word-break: break-word;
+
+  transition: 0.3s ease;
+}
+
+.contactItem a:hover {
+  color: #0d47a1;
+
+  text-decoration: underline;
+}
+
+
+/* =========================================================
+   TRUST MESSAGE
+========================================================= */
+
+.trustMessage {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 14px;
+
+  margin-top: 20px;
+  margin-bottom: 22px;
+}
+
+.trustLine {
+  width: 55px;
+  height: 1px;
+
+  background: #cdd9e6;
+}
+
+.trustMessage p {
+  margin: 0;
+
+  color: #566578;
+
+  font-size: 17px;
+
+  text-align: center;
+}
+
+.trustMessage strong {
+  color: #0d5fa8;
+}
+
+
+/* =========================================================
+   COPYRIGHT
+========================================================= */
+
+.policyCopyright {
+  text-align: center;
+
+  color: #7b8795;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 11px;
+
+  padding-top: 5px;
+}
+
+
+/* =========================================================
+   LAPTOP
+========================================================= */
+
+@media (max-width: 1200px) {
+
+  .privacyPage {
+    padding-top: 105px;
+  }
+
+  .heroHeader {
+    padding: 38px 22px 32px;
+  }
+
+  .headerInner h1 {
+    font-size: 42px;
+  }
+
+  .headerDescription {
+    font-size: 16px;
+  }
+
+  .contentWrapper {
+    max-width: 950px;
+    padding-left: 28px;
+    padding-right: 28px;
+  }
+
+  .sectionHeading h2 {
+    font-size: 22px;
+  }
+
+  .policySection > p {
+    font-size: 15px;
+  }
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .privacyPage {
+    padding-top: 95px;
+    padding-bottom: 50px;
+  }
+
+  .heroHeader {
+    padding: 35px 20px 30px;
+  }
+
+  .brandLabel {
+    font-size: 11px;
+    letter-spacing: 2.5px;
+  }
+
+  .headerInner h1 {
+    font-size: 38px;
+  }
+
+  .headerDescription {
+    max-width: 600px;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .updatedDate {
+    font-size: 11px;
+  }
+
+  .contentWrapper {
+    padding: 30px 25px 0;
+  }
+
+  .websiteInfo {
+    margin-bottom: 30px;
+  }
+
+  .sectionHeading {
+    gap: 12px;
+  }
+
+  .sectionNumber {
+    width: 38px;
+    height: 38px;
+  }
+
+  .sectionHeading h2 {
+    font-size: 21px;
+  }
+
+  .policySection > p {
+    padding-left: 50px;
+
+    font-size: 14.5px;
+
+    line-height: 1.75;
+  }
+
+  .contactDetails {
+    margin-left: 50px;
+  }
+
+  .contactItem strong {
+    font-size: 15px;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+  .privacyPage {
+    padding-top: 80px;
+    padding-bottom: 40px;
+  }
+
+  .heroHeader {
+    padding: 30px 16px 27px;
+  }
+
+  .brandLabel {
+    font-size: 10px;
+    letter-spacing: 2px;
+
+    margin-bottom: 8px;
+  }
+
+  .headerInner h1 {
+    font-size: 32px;
+  }
+
+  .headerLine {
+    width: 50px;
+    height: 2px;
+
+    margin: 12px auto;
+  }
+
+  .headerDescription {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .updatedDate {
+    margin-top: 11px;
+    font-size: 10px;
+  }
+
+
+  /* Main content */
+
+  .contentWrapper {
+    padding: 25px 16px 0;
+  }
+
+
+  /* Website */
+
+  .websiteInfo {
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 5px;
+
+    padding: 13px 15px;
+
+    margin-bottom: 28px;
+  }
+
+  .websiteLabel {
+    font-size: 10px;
+  }
+
+  .websiteInfo a {
+    font-size: 12px;
+  }
+
+
+  /* Section */
+
+  .policySection {
+    margin-bottom: 27px;
+    padding-bottom: 25px;
+  }
+
+  .sectionHeading {
+    align-items: flex-start;
+
+    gap: 10px;
+
+    margin-bottom: 12px;
+  }
+
+  .sectionNumber {
+    width: 35px;
+    height: 35px;
+
+    font-size: 10px;
+  }
+
+  .sectionHeading h2 {
+    font-size: 19px;
+    line-height: 1.25;
+  }
+
+  .headingLine {
+    width: 34px;
+    height: 2px;
+
+    margin-top: 5px;
+  }
+
+  .policySection > p {
+    padding-left: 45px;
+
+    font-size: 13.5px;
+
+    line-height: 1.75;
+  }
+
+
+  /* Contact */
+
+  .contactDetails {
+    margin-left: 0;
+
+    grid-template-columns: 1fr;
+
+    border-radius: 8px;
+  }
+
+  .contactItem {
+    min-height: auto;
+
+    padding: 15px 17px;
+
+    border-right: none !important;
+    border-bottom: 1px solid #e3ebf3 !important;
+  }
+
+  .contactItem:last-child {
+    border-bottom: none !important;
+  }
+
+  .contactItem strong {
+    font-size: 14px;
+  }
+
+  .contactItem a {
+    font-size: 12px;
+  }
+
+  .contactLabel {
+    font-size: 9px;
+  }
+
+
+  /* Trust */
+
+  .trustMessage {
+    gap: 8px;
+
+    margin-top: 14px;
+    margin-bottom: 18px;
+  }
+
+  .trustLine {
+    width: 25px;
+  }
+
+  .trustMessage p {
+    font-size: 14px;
+  }
+
+  .policyCopyright {
+    font-size: 10px;
+  }
+
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+  .privacyPage {
+    padding-top: 75px;
+  }
+
+  .heroHeader {
+    padding-left: 13px;
+    padding-right: 13px;
+  }
+
+  .headerInner h1 {
+    font-size: 29px;
+  }
+
+  .headerDescription {
+    font-size: 13px;
+  }
+
+  .contentWrapper {
+    padding-left: 13px;
+    padding-right: 13px;
+  }
+
+  .sectionNumber {
+    width: 32px;
+    height: 32px;
+
+    font-size: 9px;
+  }
+
+  .sectionHeading h2 {
+    font-size: 17px;
+  }
+
+  .policySection > p {
+    padding-left: 42px;
+
+    font-size: 12.5px;
+
+    line-height: 1.7;
+  }
+
+  .contactItem strong {
+    font-size: 13px;
+  }
+
+  .contactItem a {
+    font-size: 11px;
+  }
+
+  .trustMessage p {
+    font-size: 13px;
+  }
+
+}

@@ -1,0 +1,232 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap');
+
+.container {
+    padding:70px 5%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:40px;
+    flex-wrap:wrap;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0) 20%,
+      rgba(0, 0, 0, 0.021) 80%,
+      rgba(0, 0, 0, 0.048) 95%,
+      transparent 100%
+    ),
+    url("/projects/p6.webp");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* LEFT */
+.left{
+    flex:1 1 500px;
+    min-width:280px;
+}
+
+.tag {
+   background: linear-gradient(
+    90deg,
+    #06486e 30%,
+    #2c99d8 80%,
+    #096faa 95%
+  );
+  color: aliceblue;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 20px;
+  display: inline-block;
+  margin-bottom: 15px;
+  font-weight: 500;
+  font-family:"Cormorant Garamond";
+}
+
+.left h2 {
+  font-size: 45px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+  font-family:"Cormorant Garamond";
+  line-height: 1.2;
+  
+}
+
+/* RIGHT */
+.right{
+    flex:1 1 300px;
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+/* PHONE */
+.phoneBox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  color: #fdfdfd;
+  font-family:"Cormorant Garamond";
+}
+
+.phoneBox {
+  background: linear-gradient(
+    90deg,
+    #06486e 30%,
+    #2c99d8 80%,
+    #096faa 95%
+  );
+  color: #ffffff;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 30px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 500;
+  font-family:"Cormorant Garamond";
+}
+
+.phoneBox:hover {
+  background: #ffffff;
+  border: 2px solid #096faa;
+  color: #06486e;
+}
+
+.icon {
+  font-size: 15px;
+}
+
+/* BUTTON */
+.ctaBtn {
+  background: linear-gradient(
+    90deg,
+    #06486e 30%,
+    #2c99d8 80%,
+    #096faa 95%
+  );
+  color: #ffffff;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 30px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 800;
+  text-decoration: none;
+  font-family:"Cormorant Garamond";
+}
+
+.ctaBtn:hover {
+  background: #ffffff;
+  border: 2px solid #096faa;
+  color: #06486e;
+}
+
+/* ===================== */
+/* RESPONSIVE */
+/* ===================== */
+@media (max-width:1024px){
+
+.container{
+    padding:60px 30px;
+    gap:30px;
+}
+
+.left h2{
+    font-size:36px;
+}
+
+.right{
+    justify-content:flex-start;
+}
+
+}
+
+/* Mobile */
+@media (max-width:768px){
+
+.container{
+    min-height:280px;
+    padding:30px 20px;
+    background-attachment:fixed;
+}
+
+.tag{
+  font-size: 17px;
+}
+.left{
+    width:100%;
+}
+.left{
+    margin-bottom:0;
+}
+.right{
+    width:100%;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:8px;
+}
+
+.left h2{
+    font-size:30px;
+}
+
+.phoneBox{
+    justify-content:center;
+    font-size:18px;
+}
+
+.ctaBtn{
+    width:100%;
+    max-width:320px;
+    display:flex;
+    justify-content:center;
+}
+
+}
+
+@media (max-width:480px){
+
+.container{
+    padding:40px 15px;
+}
+.right{
+    width:100%;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:8px;
+}
+
+.tag{
+    font-size:16px;
+    line-height:22px;
+}
+.left{
+    margin-bottom:0;
+}
+.left h2{
+    font-size:24px;
+}
+
+.phoneBox{
+    font-size:15px;
+}
+
+.ctaBtn{
+    width:100%;
+    max-width:100%;
+    padding:14px;
+    font-size:16px;
+}
+
+}

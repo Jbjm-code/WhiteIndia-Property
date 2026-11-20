@@ -1,0 +1,353 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap');
+.wrapper{
+
+padding:50px 20px;
+
+background:#ffffff;
+
+font-family:"Poppins",sans-serif;
+
+}
+
+
+/* HEADING */
+.heading {
+  text-align: center;
+  font-size: 60px;
+  font-weight: 500px;
+  color: #000000;
+  margin-bottom: 30px; 
+  font-family:"Cormorant Garamond",serif;  /* was 70px */
+}
+
+
+/* GRID */
+
+.grid{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:40px;
+
+max-width:1250px;
+
+margin:auto;
+
+}
+
+
+/* CARD */
+
+.card{
+
+background:white;
+
+}
+
+
+/* IMAGE BOX */
+
+.imageBox{
+
+position:relative;
+
+overflow:hidden;
+
+border-radius:6px;
+
+box-shadow:0 10px 28px rgba(0,0,0,.12);
+
+}
+
+
+.imageBox img{
+
+width:100%;
+
+height:240px;
+
+object-fit:cover;
+
+display:block;
+
+}
+
+
+/* PRICE TAG */
+
+.priceTag{
+
+position:absolute;
+
+bottom:15px;
+padding: 5px 10px;
+left:15px;
+ background:
+      linear-gradient(
+        90deg,
+        #06486e 30%,
+        #2c99d8 80%,
+        #096faa 95%
+      );
+border-radius: 20px;
+color:white;
+
+}
+
+
+.priceTag h3{
+
+margin:0;
+ font-family: "Cormorant Infant", serif;
+font-size:15px;
+
+font-weight:700;
+
+}
+
+
+.priceTag span{
+
+font-size:15px;
+
+}
+
+
+/* CONTENT */
+
+.content{
+
+padding-top:18px;
+
+}
+
+
+.title{
+
+font-size:25px;
+ font-family: "Cormorant Infant", serif;
+font-weight:1500;
+
+color:#000000;
+
+margin-bottom:4px;
+
+}
+
+
+
+/* DIVIDER */
+
+.divider{
+
+height:1px;
+
+background:#e5e7eb;
+
+margin:12px 0;
+
+}
+
+
+/* AREA */
+
+.area{
+
+font-size:19px;
+
+color:#2661a5;
+
+}
+
+
+/* META */
+
+.meta{
+
+font-size:14px;
+
+color:#030303;
+
+}
+
+
+/* ADDRESS */
+
+.address{
+
+font-size:14px;
+
+color:#5f6c7b;
+
+}
+
+
+/* AGENT */
+
+.agent{
+
+font-size:13px;
+
+color:#7b8a9a;
+
+}
+
+
+/* TABLET */
+
+@media(max-width:1024px){
+
+.grid{
+
+grid-template-columns:repeat(2,1fr);
+
+gap:30px;
+
+}
+
+.heading{
+
+font-size:34px;
+
+}
+
+}
+
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.wrapper{
+
+padding:70px 20px;
+
+}
+
+.grid{
+
+grid-template-columns:1fr;
+
+gap:28px;
+
+}
+
+.imageBox img{
+
+height:220px;
+
+}
+
+.heading{
+
+font-size:28px;
+
+}
+
+}
+
+
+/* SMALL MOBILE */
+
+@media(max-width:420px){
+
+.imageBox img{
+
+height:200px;
+
+}
+
+.priceTag h3{
+
+font-size:18px;
+
+}
+
+.priceTag span{
+
+font-size:12px;
+
+}
+
+}
+
+.viewAllContainer {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.viewAllBtn {
+  padding: 10px 30px;
+  background: linear-gradient(
+    90deg,
+    #06486e 30%,
+    #2c99d8 80%,
+    #096faa 95%
+  );
+  color: #fff;
+  border: none;
+  border-radius: 2px;
+  font-size: 15px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.viewAllBtn:hover {
+   background: linear-gradient(
+    90deg,
+    #06486e 30%,
+    #2c99d8 80%,
+    #096faa 95%
+  );
+  transform: translateY(-2px);
+}
+
+.row {
+  padding: 12px 0;              /* top-bottom gap */
+  border-bottom: 1px solid #dcdcdc;
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.row p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #555;
+}
+
+.row strong {
+  color: #020e1d;
+  font-weight: 500;
+}
+
+.title {
+  margin-bottom: 10px;
+  color: #020e1d;
+  font-size: 28px;
+ 
+}
+/* ==========================
+   HEADING SECTION
+========================== */
+
+.headingSection {
+  max-width: 850px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.subHeading {
+  font-size: 14px;
+  line-height: 1.2;
+  color: #242425;
+  font-weight: 400;
+  max-width: 760px;
+  margin: 18px auto 0;
+}

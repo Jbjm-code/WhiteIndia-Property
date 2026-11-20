@@ -1,0 +1,713 @@
+.touchPage {
+  min-height: 100vh;
+  width: 100%;
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba(214, 231, 250, 0.65),
+      transparent 32%
+    ),
+    linear-gradient(
+      135deg,
+      #ffffff 0%,
+      #f8fbff 48%,
+      #edf5fc 100%
+    );
+
+  padding: 90px 0 90px;
+  box-sizing: border-box;
+}
+
+
+/* =========================
+   INTRO SECTION
+========================= */
+
+.introSection {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  padding: 0 25px 38px;
+  box-sizing: border-box;
+}
+
+.introContent {
+  max-width: 850px;
+}
+
+.introContent h1 {
+  margin: 0;
+ font-family: "Playfair Display", serif;
+  font-size: 62px;
+  line-height: 1.05;
+  font-weight: 600;
+  color: #06345a;
+  letter-spacing: -1.5px;
+}
+
+.goldDivider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+
+  margin: 18px auto 22px;
+}
+
+.goldDivider span {
+  display: block;
+  width: 125px;
+  height: 2px;
+  background: #d9a62e;
+}
+
+.goldDivider i {
+  width: 11px;
+  height: 11px;
+  margin: 0 -1px;
+
+  border: 2px solid #d9a62e;
+  background: #ffffff;
+
+  transform: rotate(45deg);
+  display: block;
+}
+
+.introContent p {
+  margin: 0 auto;
+
+  max-width: 780px;
+font-family: "Cormorant Infant", serif;
+ 
+  font-size: 22px;
+  line-height: 1.65;
+  font-weight: 600;
+
+  color: #17181a;
+}
+
+
+/* =========================
+   MAIN CONTACT WRAPPER
+========================= */
+
+.contactWrapper {
+  width: 100%;
+  max-width: 1260px;
+
+  margin: 0 auto;
+  padding: 0 25px;
+
+  box-sizing: border-box;
+}
+
+.contactCard {
+  position: relative;
+
+  width: 100%;
+
+  min-height: 690px;
+
+  border: 2px solid #1999e8;
+  border-radius: 30px;
+
+  background: rgba(255, 255, 255, 0.55);
+
+  box-shadow:
+    0 15px 40px rgba(28, 66, 105, 0.07),
+    inset 0 0 35px rgba(255, 255, 255, 0.8);
+
+  display: grid;
+  grid-template-columns: 44% 1px 56%;
+
+  overflow: hidden;
+}
+
+
+/* =========================
+   LEFT CONTACT INFORMATION
+========================= */
+
+.contactInfo {
+  position: relative;
+
+  padding: 55px 48px;
+
+  box-sizing: border-box;
+}
+
+.contactInfo h2 {
+  margin: 0;
+  font-family: "Cormorant Infant", serif;
+  font-size: 27px;
+  line-height: 1.2;
+  font-weight: 800;
+
+  color: #0b3c65;
+}
+
+.smallGoldLine {
+  width: 43px;
+  height: 2px;
+
+  background: #d9a62e;
+
+  margin-top: 10px;
+  margin-bottom: 35px;
+}
+
+
+/* =========================
+   INFO ITEMS
+========================= */
+
+.infoItem {
+  display: flex;
+  align-items: flex-start;
+
+  gap: 8px;
+
+  position: relative;
+  z-index: 3;
+}
+
+.iconCircle {
+  width: 39px;
+  height: 39px;
+
+  flex: 0 0 39px;
+
+  border-radius: 50%;
+
+  background: #073b66;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+
+  box-shadow: 0 4px 10px rgba(0, 48, 88, 0.16);
+}
+
+.iconCircle span {
+  font-size: 18px;
+  line-height: 1;
+  color: #ffffff;
+}
+
+.infoText {
+  padding-top: 1px;
+}
+
+.infoText h3 {
+  margin: 0 0 7px;
+
+  ffont-family: "Cormorant Infant", serif;
+  font-size: 17px;
+  font-weight: 700;
+
+  color: #222;
+}
+.infoItem strong {
+  margin: 0 0 7px;
+
+  ffont-family: "Cormorant Infant", serif;
+  font-size: 17px;
+  font-weight: 700;
+
+  color: #222;
+}
+
+.infoText{
+
+  font-family: "Cormorant Infant", serif;
+  font-size: 22px;
+}
+.infoText p {
+  margin: 0;
+font-family: "Cormorant Infant", serif;
+  font-size: 20px;
+  line-height: 1.55;
+font-weight: 800;
+  color: #2b2d30;
+}
+
+.infoSeparator {
+  width: 280px;
+  max-width: 75%;
+
+  height: 1px;
+
+  background: #e1e1e1;
+
+  margin: 25px 0 25px 0;
+}
+
+
+/* =========================
+   DECORATIVE PHONE
+========================= */
+.phoneImage {
+  position: absolute;
+
+  width: 150px;
+  height: auto;
+
+  right: 15px;
+  top: 205px;
+
+  object-fit: contain;
+
+  z-index: 1;
+}
+
+/* =========================
+   VERTICAL DIVIDER
+========================= */
+
+.verticalDivider {
+  width: 1px;
+
+  height: 610px;
+
+  align-self: center;
+
+  background: #e1e4e8;
+}
+
+
+/* =========================
+   FORM SIDE
+========================= */
+
+.formSection {
+  padding: 50px 47px;
+
+  display: flex;
+  align-items: center;
+
+  box-sizing: border-box;
+}
+
+.formCard {
+  width: 100%;
+
+  min-height: 560px;
+
+  padding: 38px 38px 35px;
+
+  box-sizing: border-box;
+
+  border-radius: 19px;
+
+  background: rgba(255,255,255,0.95);
+
+  box-shadow:
+    0 14px 35px rgba(29, 54, 80, 0.1);
+}
+
+.formCard h2 {
+  margin: 0;
+ font-family: "Playfair Display", serif;
+  font-size: 27px;
+  line-height: 1.2;
+  font-weight: 800;
+
+  color: #0a3b63;
+}
+
+.formGoldLine {
+  width: 42px;
+  height: 2px;
+
+  background: #d9a62e;
+
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+
+.formIntro {
+  margin: 0 0 25px;
+
+  font-family: "Cormorant Infant", serif;
+  font-size: 19px;
+  line-height: 1.5;
+font-weight: 600;
+  color: #1f1d1d;
+}
+
+
+/* =========================
+   FORM FIELDS
+========================= */
+
+.formCard form {
+  width: 100%;
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  gap: 15px;
+
+  margin-bottom: 14px;
+}
+
+.formCard input,
+.formCard textarea {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  border: 1px solid #e1e4e8;
+  outline: none;
+
+  background: #ffffff;
+
+  border-radius: 8px;
+font-weight: 600;
+ font-family: "Cormorant Infant", serif;
+  font-size: 18px;
+
+  color: #020303;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.formCard input {
+  height: 53px;
+
+  padding: 0 14px;
+
+  margin-bottom: 14px;
+}
+
+.formCard input::placeholder,
+.formCard textarea::placeholder {
+  color: #4f5458;
+}
+
+.formCard input:focus,
+.formCard textarea:focus {
+  border-color: #1d2d36;
+
+  box-shadow: 0 0 0 3px rgba(23, 155, 232, 0.08);
+}
+
+.messageWrapper {
+  position: relative;
+
+  width: 100%;
+}
+
+.formCard textarea {
+  display: block;
+
+  height: 170px;
+
+  resize: none;
+
+  padding: 15px 14px 35px;
+
+  line-height: 1.5;
+}
+
+.characterCount {
+  position: absolute;
+
+  right: 13px;
+  bottom: 10px;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+
+  color: #091b2b;
+}
+
+.formCard button {
+  display: block;
+
+  width: 190px;
+  height: 47px;
+
+  margin: 25px auto 0;
+
+  border: none;
+  border-radius: 5px;
+
+  background: #075681;
+
+  color: #ffffff;
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 15px;
+  font-weight: 600;
+
+  letter-spacing: 0.2px;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 7px 16px rgba(0, 74, 120, 0.2);
+
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.formCard button:hover {
+  background: #063f60;
+
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 10px 20px rgba(0, 74, 120, 0.25);
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1100px) {
+  .contactCard {
+    grid-template-columns: 1fr;
+  }
+
+  .verticalDivider {
+    display: none;
+  }
+
+  .contactInfo {
+    min-height: 600px;
+  }
+
+  .formSection {
+    padding-top: 0;
+    padding-bottom: 45px;
+  }
+
+  .phoneDecoration {
+    right: 10%;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .touchPage {
+    padding: 110px 0 80px;
+  }
+
+  .introSection {
+    padding-bottom: 30px;
+  }
+
+  .introContent h1 {
+    font-size: 46px;
+  }
+
+  .introContent p {
+    font-size: 17px;
+  }
+
+  .contactWrapper {
+    padding: 0 15px;
+  }
+
+  .contactCard {
+    border-radius: 22px;
+  }
+
+  .contactInfo {
+    padding: 40px 28px;
+
+    min-height: auto;
+  }
+
+  .phoneDecoration {
+    display: none;
+  }
+
+  .formSection {
+    padding: 20px;
+  }
+
+  .formCard {
+    padding: 30px 22px;
+  }
+
+  .formRow {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .formCard button {
+    width: 100%;
+  }
+
+  /* =========================================
+   MOBILE PHONE IMAGE
+   Show phone image first
+========================================= */
+
+.phoneImage {
+  position: static;
+  order: -1;
+
+  width: 150px;
+  height: auto;
+
+  display: block;
+
+  margin: 0 auto 0px;
+margin-top: 30px;
+  object-fit: contain;
+
+  z-index: 1;
+}
+}
+
+
+@media (max-width: 480px) {
+  .introContent h1 {
+    font-size: 36px;
+  }
+
+  .introContent p {
+    font-size: 19px;
+  }
+
+  .contactInfo h2 {
+    font-size: 23px;
+  }
+
+  .infoText p {
+    font-size: 18px;
+  }
+
+  .formCard h2 {
+    font-size: 25px;
+  }
+}
+
+/* =========================
+   SUCCESS POPUP
+========================= */
+
+.success-popup {
+  position: fixed;
+
+  top: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: min(450px, calc(100% - 40px));
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 15px;
+
+  padding: 16px 18px;
+
+  box-sizing: border-box;
+
+  border-radius: 10px;
+
+  background: #eaf8ee;
+  color: #138a3d;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+
+  border: 1px solid #b9e5c6;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+
+  z-index: 99999;
+
+  animation: successPopupIn 0.3s ease;
+}
+
+
+/* =========================
+   CLOSE BUTTON
+========================= */
+
+.success-popup-close {
+  flex: 0 0 28px;
+
+  width: 28px;
+  height: 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 50%;
+
+  background: transparent;
+
+  color: #138a3d;
+
+  font-size: 23px;
+  font-weight: 700;
+
+  line-height: 1;
+
+  cursor: pointer;
+
+  padding: 0;
+}
+
+.success-popup-close:hover {
+  background: rgba(19, 138, 61, 0.10);
+  color: #0b632b;
+}
+
+
+/* =========================
+   POPUP ANIMATION
+========================= */
+
+@keyframes successPopupIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 480px) {
+
+  .success-popup {
+    top: 20px;
+    width: calc(100% - 30px);
+    padding: 14px 15px;
+    font-size: 14px;
+  }
+
+  .success-popup-close {
+    width: 26px;
+    height: 26px;
+    font-size: 21px;
+  }
+}

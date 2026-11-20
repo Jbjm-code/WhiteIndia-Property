@@ -1,0 +1,591 @@
+/* ===================================
+   PROPERTY DETAILS PAGE
+=================================== */
+
+.propertySection { 
+    width: 100%; 
+    max-width: 1700px; 
+    margin: auto; 
+    padding: 50px 2% 30px; 
+}
+/* ===================================
+   HEADING
+=================================== */
+
+.heading {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.tag {
+  display: inline-block;
+  background: #fff;
+  color: #c89b3c;
+  border: 1px solid rgba(200, 155, 60, .2);
+  padding: 10px 22px;
+  border-radius: 40px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.heading h2 {
+  font-size: 50px;
+  color: #0b1f3a;
+  font-weight: 800;
+  margin-bottom: 18px;
+   font-family: "Cormorant Infant", serif;
+}
+
+.heading p {
+  color: #101111;
+  line-height: 1.5;
+  font-size: 23px;
+  font-weight: 900;
+   font-family: "Cormorant Infant", serif;
+}
+
+/* ===================================
+   FILTERS
+=================================== */
+
+.filterBar {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.filterBar button {
+  border: none;
+  cursor: pointer;
+  background: white;
+  padding: 14px 28px;
+  border-radius: 40px;
+  color: #0b1f3a;
+  font-weight: 600;
+  transition: .35s;
+  box-shadow: 0 10px 25px rgba(0,0,0,.06);
+}
+
+.filterBar button:hover {
+  background: #c89b3c;
+  color: white;
+}
+
+.active {
+  background: #0b1f3a !important;
+  color: white !important;
+}
+
+/* ===================================
+   PROPERTY LIST
+=================================== */
+
+.propertyList {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* ===================================
+   PROPERTY CARD
+=================================== */
+
+.propertyCard {
+  align-items: stretch;
+   width:100%;
+
+    min-height:200px;
+
+    display:flex;
+
+    gap:0;
+
+    overflow:hidden;
+
+    border-radius:10px;
+  background: white;
+  overflow: hidden;
+  border: 1px solid #ececec;
+  box-shadow: 0 15px 45px rgba(15,25,40,.08);
+  transition: .4s;
+  position: relative;
+}
+
+.propertyCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 70px rgba(15,25,40,.16);
+}
+
+/* ===================================
+   IMAGE SECTION
+=================================== */
+
+.imageSection{
+    flex: 0 0 42%;
+    max-width: 42%;
+    height: 380px;   /* Change this value */
+    overflow: hidden;
+}
+
+.imageSection img{
+    width:100%;
+    height:100%;
+    display:block;
+    object-fit:cover;
+}
+
+.propertyCard:hover img {
+  transform: scale(1.08);
+}
+
+/* ===================================
+   RERA BADGE
+=================================== */
+
+.rera {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #0b1f3a;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 40px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: .3px;
+}
+
+/* ===================================
+   CONTENT SECTION
+=================================== */
+
+.content{
+    width:58%;
+    padding:20px 25px;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-start;
+}
+
+/* ===================================
+   TOP ROW
+=================================== */
+
+.topRow{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:25px;
+    margin-bottom:5px;
+}
+
+/* ===================================
+   DEVELOPER
+=================================== */
+
+.developer{
+
+    display:inline-block;
+
+    background:#f8f4e7;
+
+    color:#c89b3c;
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+    margin-bottom:15px;
+}
+
+/* ===================================
+   PROPERTY TITLE
+=================================== */
+
+.topRow h3{
+
+    font-size:35px;
+
+    color:#0b1f3a;
+ font-family: "Cormorant Infant", serif;
+    margin-bottom:5px;
+
+    font-weight:700;
+
+    transition:.35s;
+}
+
+.propertyCard:hover h3{
+
+    color:#c89b3c;
+}
+
+/* ===================================
+   FEATURES
+=================================== */
+
+.features{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:18px;
+
+    margin-bottom:30px;
+}
+
+/* ===================================
+   FEATURE CARD
+=================================== */
+
+.feature{
+
+    background:#fafbfe;
+
+    border:1px solid #edf0f4;
+
+    border-radius:18px;
+
+    padding:20px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:16px;
+
+    transition:.35s;
+}
+
+.feature:hover{
+
+    transform:translateY(-5px);
+
+    border-color:#c89b3c;
+
+    box-shadow:0 12px 28px rgba(200,155,60,.15);
+}
+
+.feature svg{
+
+    width:50px;
+
+    height:50px;
+
+    border-radius:50%;
+
+    background:#f7f0dc;
+
+    color:#c89b3c;
+
+    padding:13px;
+
+    flex-shrink:0;
+
+    font-size:20px;
+}
+
+.feature span{
+
+    display:block;
+
+    color:#9098a4;
+
+    font-size:19px;
+
+    margin-bottom:4px;
+}
+
+.feature strong{
+
+    color:#0b1f3a;
+
+    font-size:19px;
+
+    font-weight:700;
+}
+
+
+.badge{
+    padding:10px 18px;
+    background:#f8f8f8;
+    border:1px solid #ececec;
+    border-radius:30px;
+    color:#555;
+    font-size:14px;
+    font-weight:500;
+    transition:.35s;
+}
+
+.badge:hover{
+    background:#c89b3c;
+    color:#fff;
+    border-color:#c89b3c;
+    transform:translateY(-2px);
+}
+
+
+
+.infoGrid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:14px 35px;
+    margin:25px 0;
+}
+
+.infoGrid p{
+    margin:0;
+    font-size:18px;
+    color:#252424;
+    line-height:1.7;
+}
+
+.infoGrid strong{
+    color:#0b1f3a;
+    font-weight:700;
+}
+
+/* ===================================
+   TABLET
+=================================== */
+
+@media(max-width:1200px){
+
+.propertyCard{
+
+flex-direction:column;
+
+}
+
+.imageSection{
+
+width:100%;
+
+min-width:100%;
+
+height:380px;
+
+}
+
+.features{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.topRow{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+}
+
+.priceBox{
+
+width:220px;
+
+}
+
+}
+
+/* ===================================
+   MOBILE
+=================================== */
+
+@media(max-width:768px){
+
+.propertySection{
+
+padding:90px 20px;
+
+}
+
+.heading h2{
+
+font-size:34px;
+
+}
+
+.heading p{
+
+font-size:15px;
+
+}
+
+.filterBar{
+
+gap:10px;
+
+margin-bottom:40px;
+
+}
+
+.filterBar button{
+
+padding:12px 18px;
+
+font-size:14px;
+
+}
+
+.imageSection{
+
+height:260px;
+
+}
+
+.content{
+
+padding:24px;
+
+}
+
+.topRow h3{
+
+font-size:26px;
+
+}
+
+.priceBox{
+
+width:100%;
+
+}
+
+.features{
+
+grid-template-columns:1fr;
+
+gap:15px;
+
+}
+
+.buttons{
+
+flex-direction:column;
+
+}
+
+.primaryBtn,
+.secondaryBtn{
+
+width:100%;
+
+}
+
+}
+
+/* ===================================
+   SMALL MOBILE
+=================================== */
+
+@media(max-width:480px){
+
+.propertySection{
+
+padding:80px 15px;
+
+}
+
+.heading h2{
+
+font-size:28px;
+
+}
+
+.heading p{
+
+font-size:14px;
+
+}
+
+.tag{
+
+font-size:12px;
+
+padding:8px 16px;
+
+}
+
+.imageSection{
+
+height:220px;
+
+}
+
+.content{
+
+padding:20px;
+
+}
+
+.topRow h3{
+
+font-size:22px;
+
+}
+
+.location{
+
+font-size:13px;
+
+}
+
+.description{
+
+font-size:14px;
+
+}
+
+.feature{
+
+padding:16px;
+
+}
+
+.feature svg{
+
+width:42px;
+height:42px;
+padding:10px;
+font-size:18px;
+
+}
+
+.badge{
+
+font-size:12px;
+
+padding:8px 14px;
+
+}
+
+.primaryBtn,
+.secondaryBtn{
+
+padding:15px;
+
+font-size:14px;
+
+}
+
+.loadMore button{
+
+width:100%;
+
+justify-content:center;
+
+}
+
+}

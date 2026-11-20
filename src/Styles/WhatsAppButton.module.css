@@ -1,0 +1,267 @@
+/* =====================================================
+   FLOATING WHATSAPP BUTTON
+===================================================== */
+
+.whatsappButton {
+    position: fixed;
+
+    right: 50px;
+    bottom: 50px;
+
+    width: 60px;
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #1aa125fb;
+
+    color: #ffffff;
+
+    border-radius: 50%;
+
+    text-decoration: none;
+
+    z-index: 9999;
+
+    box-shadow:
+        0 8px 25px rgba(37, 211, 102, 0.35),
+        0 4px 12px rgba(0, 0, 0, 0.15);
+
+    transition:
+        width 0.35s ease,
+        border-radius 0.35s ease,
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+
+    overflow: visible;
+}
+
+
+/* =====================================================
+   WHATSAPP ICON
+===================================================== */
+
+.iconWrapper {
+    position: relative;
+
+    z-index: 3;
+
+    width: 70px;
+    height: 70px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    font-size: 30px;
+
+    transition: transform 0.35s ease;
+}
+
+
+/* =====================================================
+   TEXT
+===================================================== */
+
+.whatsappText {
+    white-space: nowrap;
+
+    max-width: 0;
+    opacity: 0;
+
+    overflow: hidden;
+padding-left: 2px;
+    font-family: "Poppins", sans-serif;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    transition:
+        max-width 0.35s ease,
+        opacity 0.25s ease,
+        margin-right 0.35s ease;
+}
+
+
+/* =====================================================
+   HOVER
+===================================================== */
+
+.whatsappButton:hover {
+    width: 165px;
+
+    border-radius: 40px;
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 14px 35px rgba(37, 211, 102, 0.45),
+        0 8px 18px rgba(0, 0, 0, 0.18);
+}
+
+
+.whatsappButton:hover .whatsappText {
+    max-width: 100px;
+
+    opacity: 1;
+
+    margin-right: 18px;
+}
+
+
+.whatsappButton:hover .iconWrapper {
+    transform: scale(1.08);
+}
+
+
+/* =====================================================
+   PULSE ANIMATION
+===================================================== */
+
+.pulse {
+    position: absolute;
+
+    inset: -7px;
+
+    border-radius: 50%;
+
+    border: 2px solid #25D366;
+
+    opacity: 0;
+
+    animation: whatsappPulse 2.2s infinite;
+
+    pointer-events: none;
+}
+
+.whatsappIcon {
+    width: 70px;
+    height: 70px;
+
+    object-fit: contain;
+
+    display: block;
+}
+
+@keyframes whatsappPulse {
+
+    0% {
+        transform: scale(0.85);
+        opacity: 0.65;
+    }
+
+    70% {
+        transform: scale(1.25);
+        opacity: 0;
+    }
+
+    100% {
+        transform: scale(1.25);
+        opacity: 0;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .whatsappButton {
+        right: 20px;
+        bottom: 20px;
+
+        width: 58px;
+        height: 58px;
+    }
+
+
+    .iconWrapper {
+        width: 58px;
+        height: 58px;
+
+        font-size: 34px;
+    }
+
+
+    /* Mobile par text nahi dikhayenge */
+    .whatsappText {
+        display: none;
+    }
+
+
+    .whatsappButton:hover {
+        width: 58px;
+
+        border-radius: 50%;
+
+        transform: translateY(-3px);
+    }
+
+
+    .whatsappButton:hover .iconWrapper {
+        transform: scale(1.08);
+    }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 480px) {
+
+    .whatsappButton {
+        right: 16px;
+        bottom: 16px;
+
+        width: 54px;
+        height: 54px;
+    }
+
+
+    .iconWrapper {
+        width: 54px;
+        height: 54px;
+
+        font-size: 31px;
+    }
+
+
+    .pulse {
+        inset: -6px;
+    }
+
+}
+
+
+/* =====================================================
+   VERY SMALL MOBILE
+===================================================== */
+
+@media (max-width: 360px) {
+
+    .whatsappButton {
+        right: 14px;
+        bottom: 14px;
+
+        width: 52px;
+        height: 52px;
+    }
+
+
+    .iconWrapper {
+        width: 52px;
+        height: 52px;
+
+        font-size: 29px;
+    }
+
+}

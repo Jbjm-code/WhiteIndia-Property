@@ -1,0 +1,779 @@
+.wrapper {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ffffff;
+  padding: 40px 20px;
+}
+
+/* MAIN CONTAINER */
+
+.contactBox {
+  width: 100%;
+  max-width: 950px;
+
+  background: #ffffff;
+
+  border: 3px solid #1e9be4 ; /* reduced border */
+
+  border-radius: 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 50px;
+  gap: 50px;
+
+  /* 3D EFFECT */
+  box-shadow:
+    0 25px 60px rgba(0,0,0,0.15),
+    inset 0 2px 6px rgba(255,255,255,0.6);
+}
+
+/* IMAGE SECTION */
+
+.imageSection {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* PHONE IMAGE 3D EFFECT */
+
+.phoneImage {
+  width: 240px;
+  max-width: 100%;
+
+  filter: drop-shadow(0px 20px 25px rgba(0,0,0,0.25));
+
+  transition: transform 0.4s ease;
+}
+
+.phoneImage:hover {
+  transform: scale(1.08) rotate(-3deg);
+}
+
+/* FORM SECTION */
+
+.formSection {
+  flex: 1;
+
+  background: #ffffff;
+
+  padding: 30px;
+
+  border-radius: 18px;
+
+  /* FORM CARD 3D EFFECT */
+
+  box-shadow:
+    0 15px 35px rgba(0,0,0,0.12),
+    inset 0 1px 3px rgba(255,255,255,0.6);
+}
+
+.heading {
+  font-size: 30px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: #222;
+   font-family:"Cormorant Garamond";
+}
+
+.subText {
+  font-size: 20px;
+  color: #0c0c0c;
+  margin-bottom: 25px;
+  font-family: "Cormorant Infant", serif;
+  font-weight: 800;
+}
+
+/* FORM */
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* INPUTS */
+
+.input {
+  height: 44px;
+  margin-bottom: 8px;
+font-family: "Cormorant Infant", serif;
+  font-weight: 800;
+  border: none;
+  outline: none;
+
+  background: #f5f5f5;
+
+  padding-left: 14px;
+
+  border-radius: 8px;
+
+  font-size: 20px;
+
+  box-shadow:
+    inset 2px 2px 5px rgba(0,0,0,0.08),
+    inset -2px -2px 5px rgba(255,255,255,0.8);
+}
+
+/* TEXTAREA */
+
+.textarea {
+  height: 110px;
+font-family: "Cormorant Infant", serif;
+  font-weight: 800;
+  resize: none;
+
+  border: none;
+  outline: none;
+
+  background: #f5f5f5;
+
+  padding: 14px;
+
+  border-radius: 8px;
+
+  font-size: 20px;
+
+  margin-bottom: 8px;
+
+  box-shadow:
+    inset 2px 2px 5px rgba(0,0,0,0.08),
+    inset -2px -2px 5px rgba(255,255,255,0.8);
+}
+
+
+/* BUTTON */
+
+.button {
+  width: 130px;
+  height: 42px;
+
+  border: none;
+font-family: "Cormorant Infant", serif;
+  font-weight: 800;
+  background: linear-gradient(145deg,#06344e ,#096faa );
+
+  color: white;
+
+  font-size: 20px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  align-self: flex-end;
+
+  box-shadow:
+    0 8px 18px rgba(0,0,0,0.2);
+
+  transition: all 0.3s ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}
+
+/* =====================================================
+   VALIDATION
+===================================================== */
+
+.error {
+  display: block;
+  color: #dc2626;
+  font-size: 13px;
+  font-weight: 500;
+  margin-top: -8px;
+  margin-bottom: 8px;
+}
+
+
+/* Invalid input */
+
+.inputError {
+  border: 1px solid #dc2626 !important;
+}
+
+
+/* Email error */
+
+.emailErrorBox {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-top: -8px;
+  margin-bottom: 8px;
+}
+
+.emailExample {
+  color: #dc2626;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+
+/* Success message */
+
+.successMessage {
+  color: #15803d;
+  background: #f0fdf4;
+  border: 1px solid #86efac;
+  padding: 12px 15px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+
+/* Message counter */
+
+.messageBottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: -8px;
+  margin-bottom: 8px;
+}
+
+.characterCount {
+  margin-left: auto;
+  color: #777;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+
+/* Sending button */
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+  .contactBox {
+    flex-direction: column;
+    padding: 35px;
+  }
+
+  .formSection {
+    width: 100%;
+  }
+
+  .button {
+    align-self: center;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 500px) {
+
+  .contactBox {
+    padding: 25px;
+    border-width: 6px;
+  }
+
+  .heading {
+    font-size: 22px;
+  }
+
+  .phoneImage {
+    width: 170px;
+  }
+
+  .formSection {
+    padding: 20px;
+  }
+}
+
+/* =====================================================
+   FORM FIELD GROUP
+===================================================== */
+
+.fieldGroup {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+
+/* =====================================================
+   NAME / EMAIL ERROR
+===================================================== */
+
+.error {
+  display: block;
+
+  width: 100%;
+
+  color: #dc2626;
+
+  font-size: 13px;
+
+  font-weight: 500;
+
+  line-height: 1.4;
+
+  margin-top: 5px;
+
+  margin-bottom: 6px;
+
+  box-sizing: border-box;
+
+  overflow-wrap: anywhere;
+}
+
+
+/* =====================================================
+   INVALID INPUT
+===================================================== */
+
+.inputError {
+  border: 1px solid #dc2626 !important;
+
+  box-shadow:
+    0 0 0 1px rgba(220, 38, 38, 0.05) !important;
+}
+
+
+/* =====================================================
+   EMAIL ERROR BOX
+===================================================== */
+
+.emailErrorBox {
+  width: 100%;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 2px;
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+}
+
+
+/* =====================================================
+   EMAIL EXAMPLE
+===================================================== */
+
+.emailExample {
+  display: block;
+
+  color: #dc2626;
+
+  font-size: 12px;
+
+  font-weight: 500;
+
+  line-height: 1.4;
+
+  margin: 0 0 6px;
+
+  overflow-wrap: anywhere;
+}
+
+
+/* =====================================================
+   MESSAGE FIELD
+===================================================== */
+
+.messageFieldGroup {
+  width: 100%;
+
+  display: flex;
+
+  flex-direction: column;
+
+  min-width: 0;
+}
+
+
+/* =====================================================
+   MESSAGE BOTTOM
+===================================================== */
+
+.messageBottom {
+  width: 100%;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: flex-start;
+
+  gap: 10px;
+
+  margin-top: 4px;
+
+  margin-bottom: 8px;
+
+  box-sizing: border-box;
+}
+
+
+/* =====================================================
+   CHARACTER COUNT
+===================================================== */
+
+.characterCount {
+  margin-left: auto;
+
+  color: #777;
+
+  font-size: 12px;
+
+  white-space: nowrap;
+
+  flex-shrink: 0;
+}
+
+
+/* =====================================================
+   SUCCESS MESSAGE
+===================================================== */
+
+.successMessage {
+  color: #15803d;
+
+  background: #f0fdf4;
+
+  border: 1px solid #86efac;
+
+  padding: 12px 15px;
+
+  border-radius: 8px;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  margin-bottom: 18px;
+
+  overflow-wrap: anywhere;
+}
+
+
+/* =====================================================
+   SUBMIT ERROR
+===================================================== */
+
+.form > .error {
+  margin-top: 2px;
+
+  margin-bottom: 8px;
+}
+
+
+/* =====================================================
+   DISABLED BUTTON
+===================================================== */
+
+.button:disabled {
+  opacity: 0.6;
+
+  cursor: not-allowed;
+}
+
+
+/* =====================================================
+   TABLET ERROR RESPONSIVE
+===================================================== */
+
+@media (max-width: 900px) {
+
+  .error {
+    font-size: 13px;
+
+    margin-top: 5px;
+
+    margin-bottom: 6px;
+
+    line-height: 1.4;
+  }
+
+  .emailExample {
+    font-size: 12px;
+
+    line-height: 1.4;
+
+    margin-bottom: 6px;
+  }
+
+}
+
+
+/* =====================================================
+   MOBILE ERROR RESPONSIVE
+===================================================== */
+
+@media (max-width: 500px) {
+
+  .fieldGroup,
+  .messageFieldGroup {
+    width: 100%;
+
+    min-width: 0;
+  }
+
+
+  .error {
+    width: 100%;
+
+    font-size: 12px;
+
+    line-height: 1.4;
+
+    margin-top: 5px;
+
+    margin-bottom: 6px;
+
+    overflow-wrap: anywhere;
+  }
+
+
+  .emailErrorBox {
+    width: 100%;
+
+    gap: 2px;
+
+    margin: 0;
+  }
+
+
+  .emailExample {
+    width: 100%;
+
+    font-size: 11px;
+
+    line-height: 1.4;
+
+    margin-bottom: 6px;
+
+    overflow-wrap: anywhere;
+  }
+
+
+  .messageBottom {
+    width: 100%;
+
+    gap: 6px;
+
+    margin-top: 4px;
+  }
+
+
+  .characterCount {
+    font-size: 11px;
+
+    flex-shrink: 0;
+  }
+
+
+  .successMessage {
+    width: 100%;
+
+    font-size: 13px;
+
+    line-height: 1.4;
+
+    padding: 10px 12px;
+
+    box-sizing: border-box;
+
+    overflow-wrap: anywhere;
+  }
+
+}
+
+
+/* =====================================================
+   VERY SMALL MOBILE
+===================================================== */
+
+@media (max-width: 360px) {
+
+  .error {
+    font-size: 11px;
+
+    line-height: 1.35;
+  }
+
+
+  .emailExample {
+    font-size: 10px;
+
+    line-height: 1.35;
+  }
+
+
+  .successMessage {
+    font-size: 12px;
+
+    padding: 9px 10px;
+  }
+
+}
+
+.successPopupOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  padding-top: 90px;
+
+  background: rgba(0, 0, 0, 0.15);
+}
+
+.successPopup {
+  width: 420px;
+  max-width: calc(100% - 30px);
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  padding: 18px 20px;
+
+  background: #ffffff;
+
+  border: 1px solid #b9e5c6;
+  border-radius: 12px;
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.18);
+
+  animation: successPopupSlide 0.3s ease;
+}
+
+.successPopupContent {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.successIcon {
+  width: 40px;
+  height: 40px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #16803c;
+  color: #ffffff;
+
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.successPopupText {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.successPopupText strong {
+  color: #16803c;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.successPopupText span {
+  color: #333333;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.successPopupClose {
+  width: 30px;
+  height: 30px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+
+  border: none;
+  background: transparent;
+
+  color: #555555;
+
+  font-size: 27px;
+  line-height: 1;
+
+  cursor: pointer;
+}
+
+.successPopupClose:hover {
+  color: #111111;
+}
+
+@keyframes successPopupSlide {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 480px) {
+  .successPopupOverlay {
+    padding-top: 70px;
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .successPopup {
+    width: 100%;
+    padding: 16px;
+  }
+
+  .successIcon {
+    width: 36px;
+    height: 36px;
+    font-size: 19px;
+  }
+
+  .successPopupText strong {
+    font-size: 14px;
+  }
+
+  .successPopupText span {
+    font-size: 12px;
+  }
+}

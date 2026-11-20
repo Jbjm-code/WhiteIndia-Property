@@ -1,0 +1,313 @@
+.container {
+  padding: 80px 5%;
+  background-color: #f8f8f8;
+}
+
+.wrapper {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* =========================
+   IMAGE
+========================= */
+
+.imageSection {
+  flex: 1;
+}
+
+.imageSection img {
+  width: 100%;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.contentSection {
+  flex: 1;
+}
+
+.smallTitle {
+  color: #096faa;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+/* =========================
+   HEADING
+========================= */
+
+.headingRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.headingRow h2 {
+  font-size: 42px;
+  font-weight: 600;
+  color: #222;
+  line-height: 1.2;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.joinBtn {
+  background: linear-gradient(
+    90deg,
+    #06486e 30%,
+    #2c99d8 80%,
+    #096faa 95%
+  );
+  border: none;
+  padding: 12px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+  color: white;
+  font-size: 15px;
+}
+
+.joinBtn:hover {
+  background: linear-gradient(
+    90deg,
+    #06486e 30%,
+    #2c99d8 80%,
+    #096faa 95%
+  );
+}
+
+/* =========================
+   LIST
+========================= */
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.item {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 15px;
+}
+
+.icon {
+  font-size: 22px;
+  color: #ff7a00;
+  margin-top: 5px;
+  flex-shrink: 0;
+}
+
+.item h4 {
+  margin: 0;
+  font-size: 18px;
+  color: #222;
+}
+
+.item p {
+  margin: 5px 0 0;
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+}
+
+/* =========================================================
+   TABLET
+   Desktop styles remain unchanged
+========================================================= */
+/* =========================
+   MOBILE ALL SCREEN SIZES
+========================= */
+
+@media (max-width: 768px) {
+
+  .container {
+    padding: 55px 20px;
+  }
+
+  .contentSection {
+    width: 100%;
+  }
+
+  /* SMALL TITLE */
+  .smallTitle {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 16px;
+  }
+
+  /* MAIN HEADING */
+  .headingRow {
+    width: 100%;
+    margin-bottom: 40px;
+    gap: 22px;
+  }
+
+  .headingRow h2 {
+    font-size: 36px;
+    line-height: 1.25;
+    margin: 0;
+    font-weight: 600;
+  }
+
+  /* BUTTON */
+  .joinBtn {
+    width: 100%;
+    padding: 16px 20px;
+    font-size: 18px;
+  }
+
+  /* LIST */
+  .list {
+    gap: 26px;
+  }
+
+  .item {
+    flex-direction: row;
+    gap: 17px;
+    padding-bottom: 20px;
+  }
+
+  .icon {
+    font-size: 27px;
+    margin-top: 5px;
+    flex-shrink: 0;
+  }
+
+  /* ITEM TITLE */
+  .item h4 {
+    font-size: 23px;
+    line-height: 1.4;
+    margin: 0 0 7px;
+  }
+
+  /* DESCRIPTION */
+  .item p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin: 0;
+  }
+}
+
+
+/* =========================
+   SMALL MOBILE
+   480px AND BELOW
+========================= */
+
+@media (max-width: 480px) {
+
+  .container {
+    padding: 50px 18px;
+  }
+
+  .smallTitle {
+    font-size: 21px;
+    margin-bottom: 15px;
+  }
+
+  .headingRow {
+    margin-bottom: 38px;
+    gap: 20px;
+  }
+
+  .headingRow h2 {
+    font-size: 34px;
+    line-height: 1.25;
+  }
+
+  .joinBtn {
+    padding: 15px 18px;
+    font-size: 17px;
+  }
+
+  .list {
+    gap: 25px;
+  }
+
+  .item {
+    gap: 15px;
+    padding-bottom: 19px;
+  }
+
+  .icon {
+    font-size: 26px;
+  }
+
+  .item h4 {
+    font-size: 22px;
+    line-height: 1.4;
+  }
+
+  .item p {
+    font-size: 17px;
+    line-height: 1.7;
+  }
+}
+
+
+/* =========================
+   VERY SMALL MOBILE
+   375px AND BELOW
+========================= */
+
+@media (max-width: 375px) {
+
+  .container {
+    padding: 45px 16px;
+  }
+
+  .smallTitle {
+    font-size: 20px;
+  }
+
+  .headingRow {
+    margin-bottom: 35px;
+  }
+
+  .headingRow h2 {
+    font-size: 32px;
+    line-height: 1.25;
+  }
+
+  .joinBtn {
+    font-size: 17px;
+    padding: 15px 16px;
+  }
+
+  .list {
+    gap: 23px;
+  }
+
+  .item {
+    gap: 13px;
+    padding-bottom: 18px;
+  }
+
+  .icon {
+    font-size: 24px;
+  }
+
+  .item h4 {
+    font-size: 21px;
+    line-height: 1.4;
+  }
+
+  .item p {
+    font-size: 16.5px;
+    line-height: 1.7;
+  }
+}
